@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T07:30:43.081Z",
+  "generated_at": "2026-11-30T07:45:42.451Z",
   "events": [
     {
       "type": "rapid_up",
@@ -5034,49 +5034,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "PPRO",
-      "name": "PT Pembangunan Perumahan Properti Tbk",
-      "change_pct": 0,
-      "move_30min": -7.14,
-      "label": "PPRO -7.1% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ENRG",
-            "change_pct": 16.24,
-            "contribution_score": 290.73
-          },
-          {
-            "ticker": "PICO",
-            "change_pct": 16.67,
-            "contribution_score": 264.95
-          },
-          {
-            "ticker": "BREN",
-            "change_pct": 13.36,
-            "contribution_score": 209.22
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-11-30T07:30:43.081Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "BLTA",
       "name": "PT Berlian Laju Tanker Tbk",
       "change_pct": -3.33,
@@ -5249,92 +5206,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "BAUT",
-      "name": "PT Mitra Pinasthika Mustika Tbk",
-      "change_pct": 0,
-      "move_30min": -4,
-      "label": "BAUT -4.0% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ENRG",
-            "change_pct": 16.24,
-            "contribution_score": 290.73
-          },
-          {
-            "ticker": "PICO",
-            "change_pct": 16.67,
-            "contribution_score": 264.95
-          },
-          {
-            "ticker": "BREN",
-            "change_pct": 13.36,
-            "contribution_score": 209.22
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-11-30T07:30:43.081Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "PURA",
-      "name": "PT Surya Pertiwi Tbk",
-      "change_pct": 0,
-      "move_30min": -3.7,
-      "label": "PURA -3.7% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ENRG",
-            "change_pct": 16.24,
-            "contribution_score": 290.73
-          },
-          {
-            "ticker": "PICO",
-            "change_pct": 16.67,
-            "contribution_score": 264.95
-          },
-          {
-            "ticker": "BREN",
-            "change_pct": 13.36,
-            "contribution_score": 209.22
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-11-30T07:30:43.081Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "LION",
       "name": "PT Lion Metal Works Tbk",
       "change_pct": 3.05,
@@ -5464,11 +5335,54 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "PNGO",
-      "name": "PT Pinago Utama Tbk",
-      "change_pct": 13.06,
-      "move_30min": -6.08,
-      "label": "PNGO -6.1% dalam 30 menit",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": -7.69,
+      "move_30min": -14.29,
+      "label": "PPRO -14.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -109.77
+          },
+          {
+            "ticker": "PSDN",
+            "change_pct": -6.38,
+            "contribution_score": -100.77
+          },
+          {
+            "ticker": "VIVA",
+            "change_pct": -6.45,
+            "contribution_score": -100.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BAUT",
+      "name": "PT Mitra Pinasthika Mustika Tbk",
+      "change_pct": 0,
+      "move_30min": -4,
+      "label": "BAUT -4.0% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -5485,23 +5399,453 @@
           {
             "ticker": "ENRG",
             "change_pct": 16.24,
-            "contribution_score": 290.73
+            "contribution_score": 291.09
           },
           {
             "ticker": "PICO",
             "change_pct": 16.67,
-            "contribution_score": 264.95
+            "contribution_score": 266.5
           },
           {
             "ticker": "BREN",
-            "change_pct": 13.36,
-            "contribution_score": 209.22
+            "change_pct": 14.29,
+            "contribution_score": 224.97
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-11-30T07:30:43.081Z",
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PURA",
+      "name": "PT Surya Pertiwi Tbk",
+      "change_pct": 0,
+      "move_30min": -3.7,
+      "label": "PURA -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ENRG",
+            "change_pct": 16.24,
+            "contribution_score": 291.09
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": 16.67,
+            "contribution_score": 266.5
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 14.29,
+            "contribution_score": 224.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PNGO",
+      "name": "PT Pinago Utama Tbk",
+      "change_pct": 13.06,
+      "move_30min": -4.83,
+      "label": "PNGO -4.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ENRG",
+            "change_pct": 16.24,
+            "contribution_score": 291.09
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": 16.67,
+            "contribution_score": 266.5
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 14.29,
+            "contribution_score": 224.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BIPI",
+      "name": "PT Astrindo Nusantara Infrastruktur Tbk",
+      "change_pct": 0,
+      "move_30min": -3.45,
+      "label": "BIPI -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ENRG",
+            "change_pct": 16.24,
+            "contribution_score": 291.09
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": 16.67,
+            "contribution_score": 266.5
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 14.29,
+            "contribution_score": 224.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "change_pct": 0,
+      "move_30min": -3.7,
+      "label": "GOTO -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ENRG",
+            "change_pct": 16.24,
+            "contribution_score": 291.09
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": 16.67,
+            "contribution_score": 266.5
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 14.29,
+            "contribution_score": 224.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BNBR",
+      "name": "PT Bakrie & Brothers Tbk",
+      "change_pct": -2.33,
+      "move_30min": -4.55,
+      "label": "BNBR -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -109.77
+          },
+          {
+            "ticker": "PSDN",
+            "change_pct": -6.38,
+            "contribution_score": -100.77
+          },
+          {
+            "ticker": "VIVA",
+            "change_pct": -6.45,
+            "contribution_score": -100.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TRIN",
+      "name": "TRIN",
+      "change_pct": -2.22,
+      "move_30min": -4.86,
+      "label": "TRIN -4.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -109.77
+          },
+          {
+            "ticker": "PSDN",
+            "change_pct": -6.38,
+            "contribution_score": -100.77
+          },
+          {
+            "ticker": "VIVA",
+            "change_pct": -6.45,
+            "contribution_score": -100.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": 0,
+      "move_30min": -3.33,
+      "label": "ANDI -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ENRG",
+            "change_pct": 16.24,
+            "contribution_score": 291.09
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": 16.67,
+            "contribution_score": 266.5
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 14.29,
+            "contribution_score": 224.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 0,
+      "move_30min": -9.09,
+      "label": "BTEK -9.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ENRG",
+            "change_pct": 16.24,
+            "contribution_score": 291.09
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": 16.67,
+            "contribution_score": 266.5
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 14.29,
+            "contribution_score": 224.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "HOKI",
+      "name": "HOKI",
+      "change_pct": 0,
+      "move_30min": -3.03,
+      "label": "HOKI -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ENRG",
+            "change_pct": 16.24,
+            "contribution_score": 291.09
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": 16.67,
+            "contribution_score": 266.5
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 14.29,
+            "contribution_score": 224.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SAME",
+      "name": "PT Sarana Meditama Metropolitan Tbk",
+      "change_pct": 1.83,
+      "move_30min": -3.48,
+      "label": "SAME -3.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ENRG",
+            "change_pct": 16.24,
+            "contribution_score": 291.09
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": 16.67,
+            "contribution_score": 266.5
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 14.29,
+            "contribution_score": 224.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-11-30T07:45:42.451Z",
       "status": "active",
       "summary": null
     }
