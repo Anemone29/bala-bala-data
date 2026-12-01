@@ -1,4 +1,214 @@
 {
   "generated_at": "2026-12-01T08:15:54.344Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          },
+          {
+            "ticker": "BBMD",
+            "change_pct": 0.25,
+            "contribution_score": 0.46
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T02:00:42.162Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BAPI",
+      "name": "BAPI",
+      "change_pct": 13.33,
+      "move_30min": 13.33,
+      "label": "BAPI +13.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 33.02,
+            "contribution_score": 582.37
+          },
+          {
+            "ticker": "RAJA",
+            "change_pct": 18.18,
+            "contribution_score": 337.2
+          },
+          {
+            "ticker": "GSMF",
+            "change_pct": 15.71,
+            "contribution_score": 257.14
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T08:15:54.344Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": -6.67,
+      "move_30min": -3.45,
+      "label": "ANDI -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ANDI",
+            "change_pct": -6.67,
+            "contribution_score": -96.19
+          },
+          {
+            "ticker": "POLA",
+            "change_pct": -6.93,
+            "contribution_score": -95.73
+          },
+          {
+            "ticker": "PSDN",
+            "change_pct": -6.82,
+            "contribution_score": -91.72
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T08:15:54.344Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 0,
+      "move_30min": 10,
+      "label": "BTEK +10.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 33.02,
+            "contribution_score": 582.37
+          },
+          {
+            "ticker": "RAJA",
+            "change_pct": 18.18,
+            "contribution_score": 337.2
+          },
+          {
+            "ticker": "GSMF",
+            "change_pct": 15.71,
+            "contribution_score": 257.14
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T08:15:54.344Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 0,
+      "move_30min": -10,
+      "label": "TAXI -10.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 33.02,
+            "contribution_score": 582.37
+          },
+          {
+            "ticker": "RAJA",
+            "change_pct": 18.18,
+            "contribution_score": 337.2
+          },
+          {
+            "ticker": "GSMF",
+            "change_pct": 15.71,
+            "contribution_score": 257.14
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T08:15:54.344Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
