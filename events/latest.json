@@ -1,4 +1,214 @@
 {
   "generated_at": "2026-12-01T06:45:54.370Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          },
+          {
+            "ticker": "BBMD",
+            "change_pct": 0.25,
+            "contribution_score": 0.46
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T02:00:42.162Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IPTV",
+      "name": "PT MNC Vision Networks Tbk",
+      "change_pct": 0,
+      "move_30min": -5.56,
+      "label": "IPTV -5.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 20.75,
+            "contribution_score": 342.29
+          },
+          {
+            "ticker": "GSMF",
+            "change_pct": 18.57,
+            "contribution_score": 304.25
+          },
+          {
+            "ticker": "BRNA",
+            "change_pct": 16.83,
+            "contribution_score": 202.09
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T06:45:54.370Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 11.11,
+      "move_30min": 11.11,
+      "label": "TAXI +11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 20.75,
+            "contribution_score": 342.29
+          },
+          {
+            "ticker": "GSMF",
+            "change_pct": 18.57,
+            "contribution_score": 304.25
+          },
+          {
+            "ticker": "BRNA",
+            "change_pct": 16.83,
+            "contribution_score": 202.09
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T06:45:54.370Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": -3.33,
+      "move_30min": -3.33,
+      "label": "ANDI -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "POLA",
+            "change_pct": -6.93,
+            "contribution_score": -95.09
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": -6.06,
+            "contribution_score": -86.31
+          },
+          {
+            "ticker": "PSDN",
+            "change_pct": -6.06,
+            "contribution_score": -81.03
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T06:45:54.370Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": -7.14,
+      "label": "PPRO -7.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 20.75,
+            "contribution_score": 342.29
+          },
+          {
+            "ticker": "GSMF",
+            "change_pct": 18.57,
+            "contribution_score": 304.25
+          },
+          {
+            "ticker": "BRNA",
+            "change_pct": 16.83,
+            "contribution_score": 202.09
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-01T06:45:54.370Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
