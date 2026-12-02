@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T04:19:12.912Z",
+  "generated_at": "2026-12-02T04:32:42.255Z",
   "events": [
     {
       "type": "breadth_up",
@@ -3175,49 +3175,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "NETV",
-      "name": "PT MDTV Media Technologies Tbk",
-      "change_pct": -12.12,
-      "move_30min": -3.33,
-      "label": "NETV -3.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "NETV",
-            "change_pct": -12.12,
-            "contribution_score": -178.13
-          },
-          {
-            "ticker": "ANDI",
-            "change_pct": -6.67,
-            "contribution_score": -89.93
-          },
-          {
-            "ticker": "BRMS",
-            "change_pct": -4.76,
-            "contribution_score": -83.76
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-02T04:19:12.912Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "VIVA",
       "name": "PT Visi Media Asia Tbk",
       "change_pct": -3.45,
@@ -3390,6 +3347,49 @@
     },
     {
       "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": -12.12,
+      "move_30min": -3.33,
+      "label": "NETV -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "NETV",
+            "change_pct": -12.12,
+            "contribution_score": -178.29
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.06
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -4.76,
+            "contribution_score": -83.81
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
       "ticker": "BAUT",
       "name": "PT Mitra Pinasthika Mustika Tbk",
       "change_pct": -4,
@@ -3411,23 +3411,23 @@
           {
             "ticker": "NETV",
             "change_pct": -12.12,
-            "contribution_score": -178.13
+            "contribution_score": -178.29
           },
           {
-            "ticker": "ANDI",
-            "change_pct": -6.67,
-            "contribution_score": -89.93
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.06
           },
           {
             "ticker": "BRMS",
             "change_pct": -4.76,
-            "contribution_score": -83.76
+            "contribution_score": -83.81
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-02T04:19:12.912Z",
+      "detected_at": "2026-12-02T04:32:42.255Z",
       "status": "active",
       "summary": null
     },
@@ -3436,8 +3436,8 @@
       "ticker": "MASB",
       "name": "PT Bank Multiarta Sentosa Tbk",
       "change_pct": 13,
-      "move_30min": 13,
-      "label": "MASB +13.0% dalam 30 menit",
+      "move_30min": 9.87,
+      "label": "MASB +9.9% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -3454,23 +3454,410 @@
           {
             "ticker": "DOID",
             "change_pct": 18.18,
-            "contribution_score": 319.64
+            "contribution_score": 319.99
           },
           {
             "ticker": "BNLI",
             "change_pct": 25,
-            "contribution_score": 316.6
+            "contribution_score": 316.82
           },
           {
-            "ticker": "BAPI",
-            "change_pct": 13.33,
-            "contribution_score": 199.95
+            "ticker": "KOTA",
+            "change_pct": 10.29,
+            "contribution_score": 200.39
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-02T04:19:12.912Z",
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "HOKI",
+      "name": "HOKI",
+      "change_pct": 0,
+      "move_30min": -5.88,
+      "label": "HOKI -5.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 18.18,
+            "contribution_score": 319.99
+          },
+          {
+            "ticker": "BNLI",
+            "change_pct": 25,
+            "contribution_score": 316.82
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": 10.29,
+            "contribution_score": 200.39
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SMBR",
+      "name": "PT Semen Baturaja (Persero) Tbk",
+      "change_pct": -2.31,
+      "move_30min": -3.05,
+      "label": "SMBR -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "NETV",
+            "change_pct": -12.12,
+            "contribution_score": -178.29
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.06
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -4.76,
+            "contribution_score": -83.81
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "EMDE",
+      "name": "EMDE",
+      "change_pct": -1.89,
+      "move_30min": -3.7,
+      "label": "EMDE -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "NETV",
+            "change_pct": -12.12,
+            "contribution_score": -178.29
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.06
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -4.76,
+            "contribution_score": -83.81
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BCAP",
+      "name": "PT MNC Kapital Indonesia Tbk",
+      "change_pct": 0,
+      "move_30min": -4.55,
+      "label": "BCAP -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 18.18,
+            "contribution_score": 319.99
+          },
+          {
+            "ticker": "BNLI",
+            "change_pct": 25,
+            "contribution_score": 316.82
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": 10.29,
+            "contribution_score": 200.39
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IPTV",
+      "name": "PT MNC Vision Networks Tbk",
+      "change_pct": -5.56,
+      "move_30min": -5.56,
+      "label": "IPTV -5.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "NETV",
+            "change_pct": -12.12,
+            "contribution_score": -178.29
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.06
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -4.76,
+            "contribution_score": -83.81
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SAFE",
+      "name": "SAFE",
+      "change_pct": 4.84,
+      "move_30min": -3.7,
+      "label": "SAFE -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 18.18,
+            "contribution_score": 319.99
+          },
+          {
+            "ticker": "BNLI",
+            "change_pct": 25,
+            "contribution_score": 316.82
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": 10.29,
+            "contribution_score": 200.39
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "EPMT",
+      "name": "PT Enseval Putera Megatrading Tbk",
+      "change_pct": 0,
+      "move_30min": -3.17,
+      "label": "EPMT -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 18.18,
+            "contribution_score": 319.99
+          },
+          {
+            "ticker": "BNLI",
+            "change_pct": 25,
+            "contribution_score": 316.82
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": 10.29,
+            "contribution_score": 200.39
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "DMND",
+      "name": "PT Diamond Food Indonesia Tbk",
+      "change_pct": -5.26,
+      "move_30min": -4.42,
+      "label": "DMND -4.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "NETV",
+            "change_pct": -12.12,
+            "contribution_score": -178.29
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.06
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -4.76,
+            "contribution_score": -83.81
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SONA",
+      "name": "PT Sona Topas Tourism Industry Tbk",
+      "change_pct": -2.8,
+      "move_30min": -4.59,
+      "label": "SONA -4.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "NETV",
+            "change_pct": -12.12,
+            "contribution_score": -178.29
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.06
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -4.76,
+            "contribution_score": -83.81
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T04:32:42.255Z",
       "status": "active",
       "summary": null
     }
