@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T07:16:50.033Z",
+  "generated_at": "2026-12-02T07:30:00.000Z",
   "events": [
     {
       "type": "breadth_up",
@@ -5191,6 +5191,82 @@
         "macro_active": null
       },
       "detected_at": "2026-12-02T07:16:50.033Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BABP",
+      "name": "PT Bank MNC Internasional Tbk",
+      "change_pct": 4.55,
+      "move_30min": -4.17,
+      "label": "BABP -4.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "name": "Financial Services",
+            "avg_change_pct": 0.23
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BBKP",
+            "change_pct": 5.88,
+            "contribution_score": 93.21
+          },
+          {
+            "ticker": "BABP",
+            "change_pct": 4.55,
+            "contribution_score": 63.39
+          },
+          {
+            "ticker": "BBHI",
+            "change_pct": 3.2,
+            "contribution_score": 36.87
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:30:00.000Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BCAP",
+      "name": "PT MNC Kapital Indonesia Tbk",
+      "change_pct": 0,
+      "move_30min": -4.55,
+      "label": "BCAP -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "name": "Financial Services",
+            "avg_change_pct": 0.23
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BBKP",
+            "change_pct": 5.88,
+            "contribution_score": 93.21
+          },
+          {
+            "ticker": "BABP",
+            "change_pct": 4.55,
+            "contribution_score": 63.39
+          },
+          {
+            "ticker": "BBHI",
+            "change_pct": 3.2,
+            "contribution_score": 36.87
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:30:00.000Z",
       "status": "active",
       "summary": null
     }
