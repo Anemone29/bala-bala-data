@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:46:07.892Z",
+  "generated_at": "2026-12-02T07:01:35.395Z",
   "events": [
     {
       "type": "breadth_up",
@@ -4572,23 +4572,23 @@
           {
             "ticker": "BNLI",
             "change_pct": 25,
-            "contribution_score": 317.53
-          },
-          {
-            "ticker": "KOTA",
-            "change_pct": 10.29,
-            "contribution_score": 200.69
+            "contribution_score": 317.55
           },
           {
             "ticker": "DOID",
-            "change_pct": 10.49,
-            "contribution_score": 181.17
+            "change_pct": 15.38,
+            "contribution_score": 270.55
+          },
+          {
+            "ticker": "FPNI",
+            "change_pct": 15.38,
+            "contribution_score": 215.34
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-02T06:46:07.892Z",
+      "detected_at": "2026-12-02T07:01:35.395Z",
       "status": "active",
       "summary": null
     },
@@ -4613,25 +4613,326 @@
         ],
         "tickers": [
           {
-            "ticker": "NETV",
-            "change_pct": -12.12,
-            "contribution_score": -178.45
-          },
-          {
-            "ticker": "PPRO",
-            "change_pct": -7.14,
-            "contribution_score": -95.66
-          },
-          {
             "ticker": "BRMS",
-            "change_pct": -5.36,
-            "contribution_score": -95
+            "change_pct": -5.95,
+            "contribution_score": -105.83
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": -6.87,
+            "contribution_score": -64.19
+          },
+          {
+            "ticker": "RAJA",
+            "change_pct": -4.08,
+            "contribution_score": -64.06
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-02T06:46:07.892Z",
+      "detected_at": "2026-12-02T07:01:35.395Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MEDS",
+      "name": "MEDS",
+      "change_pct": -1.61,
+      "move_30min": -4.69,
+      "label": "MEDS -4.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRMS",
+            "change_pct": -5.95,
+            "contribution_score": -105.83
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": -6.87,
+            "contribution_score": -64.19
+          },
+          {
+            "ticker": "RAJA",
+            "change_pct": -4.08,
+            "contribution_score": -64.06
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:01:35.395Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "FPNI",
+      "name": "PT Lotte Chemical Titan Tbk",
+      "change_pct": 15.38,
+      "move_30min": 7.14,
+      "label": "FPNI +7.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BNLI",
+            "change_pct": 25,
+            "contribution_score": 317.55
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 15.38,
+            "contribution_score": 270.55
+          },
+          {
+            "ticker": "FPNI",
+            "change_pct": 15.38,
+            "contribution_score": 215.34
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:01:35.395Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": 7.69,
+      "label": "PPRO +7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BNLI",
+            "change_pct": 25,
+            "contribution_score": 317.55
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 15.38,
+            "contribution_score": 270.55
+          },
+          {
+            "ticker": "FPNI",
+            "change_pct": 15.38,
+            "contribution_score": 215.34
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:01:35.395Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IFSH",
+      "name": "PT Ifishdeco Tbk",
+      "change_pct": 13.55,
+      "move_30min": -3.3,
+      "label": "IFSH -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BNLI",
+            "change_pct": 25,
+            "contribution_score": 317.55
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 15.38,
+            "contribution_score": 270.55
+          },
+          {
+            "ticker": "FPNI",
+            "change_pct": 15.38,
+            "contribution_score": 215.34
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:01:35.395Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "RODA",
+      "name": "PT Pikko Land Development Tbk",
+      "change_pct": 0,
+      "move_30min": -3.13,
+      "label": "RODA -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BNLI",
+            "change_pct": 25,
+            "contribution_score": 317.55
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 15.38,
+            "contribution_score": 270.55
+          },
+          {
+            "ticker": "FPNI",
+            "change_pct": 15.38,
+            "contribution_score": 215.34
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:01:35.395Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OMRE",
+      "name": "PT Indonesia Prima Property Tbk",
+      "change_pct": -3.68,
+      "move_30min": -5.18,
+      "label": "OMRE -5.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRMS",
+            "change_pct": -5.95,
+            "contribution_score": -105.83
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": -6.87,
+            "contribution_score": -64.19
+          },
+          {
+            "ticker": "RAJA",
+            "change_pct": -4.08,
+            "contribution_score": -64.06
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:01:35.395Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "INDR",
+      "name": "INDR",
+      "change_pct": -1.21,
+      "move_30min": -3.17,
+      "label": "INDR -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRMS",
+            "change_pct": -5.95,
+            "contribution_score": -105.83
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": -6.87,
+            "contribution_score": -64.19
+          },
+          {
+            "ticker": "RAJA",
+            "change_pct": -4.08,
+            "contribution_score": -64.06
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-02T07:01:35.395Z",
       "status": "active",
       "summary": null
     }
