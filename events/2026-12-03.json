@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T06:30:38.591Z",
+  "generated_at": "2026-12-03T06:45:38.123Z",
   "events": [
     {
       "type": "breadth_up",
@@ -3346,92 +3346,6 @@
       "summary": null
     },
     {
-      "type": "rapid_down",
-      "ticker": "VIVA",
-      "name": "PT Visi Media Asia Tbk",
-      "change_pct": -6.67,
-      "move_30min": -3.45,
-      "label": "VIVA -3.4% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "BRNA",
-            "change_pct": -12.9,
-            "contribution_score": -114.62
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.22,
-            "contribution_score": -104.9
-          },
-          {
-            "ticker": "KOTA",
-            "change_pct": -5.33,
-            "contribution_score": -90.95
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-03T06:30:38.591Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "ASLC",
-      "name": "PT Autopedia Sukses Lestari Tbk",
-      "change_pct": -2.17,
-      "move_30min": -4.26,
-      "label": "ASLC -4.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "BRNA",
-            "change_pct": -12.9,
-            "contribution_score": -114.62
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.22,
-            "contribution_score": -104.9
-          },
-          {
-            "ticker": "KOTA",
-            "change_pct": -5.33,
-            "contribution_score": -90.95
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-03T06:30:38.591Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_up",
       "ticker": "SHID",
       "name": "SHID",
@@ -3476,11 +3390,11 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "INPS",
-      "name": "Indah Prakasa Sentosa Tbk.",
-      "change_pct": -9.22,
-      "move_30min": -10.95,
-      "label": "INPS -11.0% dalam 30 menit",
+      "ticker": "VIVA",
+      "name": "PT Visi Media Asia Tbk",
+      "change_pct": -6.67,
+      "move_30min": -3.45,
+      "label": "VIVA -3.4% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -3497,7 +3411,7 @@
           {
             "ticker": "BRNA",
             "change_pct": -12.9,
-            "contribution_score": -114.62
+            "contribution_score": -114.63
           },
           {
             "ticker": "INPS",
@@ -3505,15 +3419,101 @@
             "contribution_score": -104.9
           },
           {
-            "ticker": "KOTA",
-            "change_pct": -5.33,
-            "contribution_score": -90.95
+            "ticker": "VIVA",
+            "change_pct": -6.67,
+            "contribution_score": -88.18
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T06:30:38.591Z",
+      "detected_at": "2026-12-03T06:45:38.123Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ASLC",
+      "name": "PT Autopedia Sukses Lestari Tbk",
+      "change_pct": -2.17,
+      "move_30min": -4.26,
+      "label": "ASLC -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -114.63
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.22,
+            "contribution_score": -104.9
+          },
+          {
+            "ticker": "VIVA",
+            "change_pct": -6.67,
+            "contribution_score": -88.18
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T06:45:38.123Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "INPS",
+      "name": "Indah Prakasa Sentosa Tbk.",
+      "change_pct": -9.22,
+      "move_30min": -9.22,
+      "label": "INPS -9.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -114.63
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.22,
+            "contribution_score": -104.9
+          },
+          {
+            "ticker": "VIVA",
+            "change_pct": -6.67,
+            "contribution_score": -88.18
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T06:45:38.123Z",
       "status": "active",
       "summary": null
     },
@@ -3540,23 +3540,23 @@
           {
             "ticker": "PIPA",
             "change_pct": 26.92,
-            "contribution_score": 497.64
+            "contribution_score": 498.91
           },
           {
             "ticker": "VOKS",
             "change_pct": 23.27,
-            "contribution_score": 344.84
+            "contribution_score": 345.09
           },
           {
             "ticker": "BTEK",
             "change_pct": 10,
-            "contribution_score": 158.79
+            "contribution_score": 158.85
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T06:30:38.591Z",
+      "detected_at": "2026-12-03T06:45:38.123Z",
       "status": "active",
       "summary": null
     },
@@ -3565,8 +3565,8 @@
       "ticker": "AKSI",
       "name": "AKSI",
       "change_pct": -1.69,
-      "move_30min": -4.92,
-      "label": "AKSI -4.9% dalam 30 menit",
+      "move_30min": -3.33,
+      "label": "AKSI -3.3% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -3583,7 +3583,7 @@
           {
             "ticker": "BRNA",
             "change_pct": -12.9,
-            "contribution_score": -114.62
+            "contribution_score": -114.63
           },
           {
             "ticker": "INPS",
@@ -3591,15 +3591,15 @@
             "contribution_score": -104.9
           },
           {
-            "ticker": "KOTA",
-            "change_pct": -5.33,
-            "contribution_score": -90.95
+            "ticker": "VIVA",
+            "change_pct": -6.67,
+            "contribution_score": -88.18
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T06:30:38.591Z",
+      "detected_at": "2026-12-03T06:45:38.123Z",
       "status": "active",
       "summary": null
     },
@@ -3608,8 +3608,8 @@
       "ticker": "SGRO",
       "name": "PT Prime Agri Resources Tbk",
       "change_pct": 9.16,
-      "move_30min": 9.44,
-      "label": "SGRO +9.4% dalam 30 menit",
+      "move_30min": 9.72,
+      "label": "SGRO +9.7% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -3626,23 +3626,23 @@
           {
             "ticker": "PIPA",
             "change_pct": 26.92,
-            "contribution_score": 497.64
+            "contribution_score": 498.91
           },
           {
             "ticker": "VOKS",
             "change_pct": 23.27,
-            "contribution_score": 344.84
+            "contribution_score": 345.09
           },
           {
             "ticker": "BTEK",
             "change_pct": 10,
-            "contribution_score": 158.79
+            "contribution_score": 158.85
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T06:30:38.591Z",
+      "detected_at": "2026-12-03T06:45:38.123Z",
       "status": "active",
       "summary": null
     },
@@ -3651,8 +3651,51 @@
       "ticker": "ARTA",
       "name": "PT Arthavest Tbk",
       "change_pct": 8.3,
-      "move_30min": -3.13,
-      "label": "ARTA -3.1% dalam 30 menit",
+      "move_30min": -14.84,
+      "label": "ARTA -14.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -114.63
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.22,
+            "contribution_score": -104.9
+          },
+          {
+            "ticker": "VIVA",
+            "change_pct": -6.67,
+            "contribution_score": -88.18
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T06:45:38.123Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 10,
+      "move_30min": 10,
+      "label": "BTEK +10.0% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -3669,23 +3712,195 @@
           {
             "ticker": "PIPA",
             "change_pct": 26.92,
-            "contribution_score": 497.64
+            "contribution_score": 498.91
           },
           {
             "ticker": "VOKS",
             "change_pct": 23.27,
-            "contribution_score": 344.84
+            "contribution_score": 345.09
           },
           {
             "ticker": "BTEK",
             "change_pct": 10,
-            "contribution_score": 158.79
+            "contribution_score": 158.85
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T06:30:38.591Z",
+      "detected_at": "2026-12-03T06:45:38.123Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GDST",
+      "name": "PT Gunawan Dianjaya Steel Tbk",
+      "change_pct": 2.3,
+      "move_30min": -4.3,
+      "label": "GDST -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 26.92,
+            "contribution_score": 498.91
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 23.27,
+            "contribution_score": 345.09
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 10,
+            "contribution_score": 158.85
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T06:45:38.123Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "AYLS",
+      "name": "Arkayana Lestari Grup Tbk.",
+      "change_pct": 1.16,
+      "move_30min": -4.89,
+      "label": "AYLS -4.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 26.92,
+            "contribution_score": 498.91
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 23.27,
+            "contribution_score": 345.09
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 10,
+            "contribution_score": 158.85
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T06:45:38.123Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BAPI",
+      "name": "BAPI",
+      "change_pct": -6.25,
+      "move_30min": -6.25,
+      "label": "BAPI -6.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -114.63
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.22,
+            "contribution_score": -104.9
+          },
+          {
+            "ticker": "VIVA",
+            "change_pct": -6.67,
+            "contribution_score": -88.18
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T06:45:38.123Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BLUE",
+      "name": "Berkah Prima Perkasa Tbk.",
+      "change_pct": 9.47,
+      "move_30min": -5.45,
+      "label": "BLUE -5.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 26.92,
+            "contribution_score": 498.91
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 23.27,
+            "contribution_score": 345.09
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 10,
+            "contribution_score": 158.85
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T06:45:38.123Z",
       "status": "active",
       "summary": null
     }
