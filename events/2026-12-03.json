@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T07:15:38.174Z",
+  "generated_at": "2026-12-03T07:30:38.232Z",
   "events": [
     {
       "type": "breadth_up",
@@ -3906,49 +3906,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "NETV",
-      "name": "PT MDTV Media Technologies Tbk",
-      "change_pct": 3.45,
-      "move_30min": -3.23,
-      "label": "NETV -3.2% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "PIPA",
-            "change_pct": 26.92,
-            "contribution_score": 500.85
-          },
-          {
-            "ticker": "VOKS",
-            "change_pct": 23.27,
-            "contribution_score": 345.35
-          },
-          {
-            "ticker": "GZCO",
-            "change_pct": 10.08,
-            "contribution_score": 165.39
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-03T07:00:38.310Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "BCAP",
       "name": "PT MNC Kapital Indonesia Tbk",
       "change_pct": -4.76,
@@ -3981,49 +3938,6 @@
             "ticker": "TRIN",
             "change_pct": -6.04,
             "contribution_score": -89.32
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-03T07:00:38.310Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "PPRO",
-      "name": "PT Pembangunan Perumahan Properti Tbk",
-      "change_pct": 0,
-      "move_30min": -7.14,
-      "label": "PPRO -7.1% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "PIPA",
-            "change_pct": 26.92,
-            "contribution_score": 500.85
-          },
-          {
-            "ticker": "VOKS",
-            "change_pct": 23.27,
-            "contribution_score": 345.35
-          },
-          {
-            "ticker": "GZCO",
-            "change_pct": 10.08,
-            "contribution_score": 165.39
           }
         ],
         "foreign_flow": null,
@@ -4422,6 +4336,92 @@
     },
     {
       "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": 3.45,
+      "move_30min": -3.33,
+      "label": "NETV -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 28.21,
+            "contribution_score": 529.9
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 24.42,
+            "contribution_score": 364.71
+          },
+          {
+            "ticker": "BPII",
+            "change_pct": 25,
+            "contribution_score": 244.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": -14.29,
+      "move_30min": -7.69,
+      "label": "PPRO -7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -14.29,
+            "contribution_score": -188.74
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": -10,
+            "contribution_score": -137.13
+          },
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -118.63
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
       "ticker": "JECC",
       "name": "JECC",
       "change_pct": 0.78,
@@ -4442,24 +4442,24 @@
         "tickers": [
           {
             "ticker": "PIPA",
-            "change_pct": 25.64,
-            "contribution_score": 477.6
+            "change_pct": 28.21,
+            "contribution_score": 529.9
           },
           {
             "ticker": "VOKS",
             "change_pct": 24.42,
-            "contribution_score": 364.52
+            "contribution_score": 364.71
           },
           {
             "ticker": "BPII",
-            "change_pct": 21.94,
-            "contribution_score": 193.49
+            "change_pct": 25,
+            "contribution_score": 244.57
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T07:15:38.174Z",
+      "detected_at": "2026-12-03T07:30:38.232Z",
       "status": "active",
       "summary": null
     },
@@ -4467,9 +4467,9 @@
       "type": "rapid_up",
       "ticker": "BPII",
       "name": "PT Batavia Prosperindo Internasional Tbk",
-      "change_pct": 21.94,
-      "move_30min": 16.59,
-      "label": "BPII +16.6% dalam 30 menit",
+      "change_pct": 25,
+      "move_30min": 19.51,
+      "label": "BPII +19.5% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -4485,24 +4485,368 @@
         "tickers": [
           {
             "ticker": "PIPA",
-            "change_pct": 25.64,
-            "contribution_score": 477.6
+            "change_pct": 28.21,
+            "contribution_score": 529.9
           },
           {
             "ticker": "VOKS",
             "change_pct": 24.42,
-            "contribution_score": 364.52
+            "contribution_score": 364.71
           },
           {
             "ticker": "BPII",
-            "change_pct": 21.94,
-            "contribution_score": 193.49
+            "change_pct": 25,
+            "contribution_score": 244.57
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T07:15:38.174Z",
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 0,
+      "move_30min": -9.09,
+      "label": "BTEK -9.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 28.21,
+            "contribution_score": 529.9
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 24.42,
+            "contribution_score": 364.71
+          },
+          {
+            "ticker": "BPII",
+            "change_pct": 25,
+            "contribution_score": 244.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": -10,
+      "move_30min": -10,
+      "label": "TAXI -10.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -14.29,
+            "contribution_score": -188.74
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": -10,
+            "contribution_score": -137.13
+          },
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -118.63
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "VIVA",
+      "name": "PT Visi Media Asia Tbk",
+      "change_pct": -6.67,
+      "move_30min": -3.45,
+      "label": "VIVA -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -14.29,
+            "contribution_score": -188.74
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": -10,
+            "contribution_score": -137.13
+          },
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -118.63
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "VICI",
+      "name": "PT Victoria Care Indonesia Tbk",
+      "change_pct": 0.63,
+      "move_30min": -3.61,
+      "label": "VICI -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 28.21,
+            "contribution_score": 529.9
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 24.42,
+            "contribution_score": 364.71
+          },
+          {
+            "ticker": "BPII",
+            "change_pct": 25,
+            "contribution_score": 244.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BMAS",
+      "name": "PT Bank Maspion Indonesia Tbk",
+      "change_pct": 0.55,
+      "move_30min": -6.19,
+      "label": "BMAS -6.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 28.21,
+            "contribution_score": 529.9
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 24.42,
+            "contribution_score": 364.71
+          },
+          {
+            "ticker": "BPII",
+            "change_pct": 25,
+            "contribution_score": 244.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "AWAN",
+      "name": "Era Digital Media Tbk.",
+      "change_pct": 0,
+      "move_30min": -3.29,
+      "label": "AWAN -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 28.21,
+            "contribution_score": 529.9
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 24.42,
+            "contribution_score": 364.71
+          },
+          {
+            "ticker": "BPII",
+            "change_pct": 25,
+            "contribution_score": 244.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SOHO",
+      "name": "PT Soho Global Health Tbk",
+      "change_pct": -3.03,
+      "move_30min": -3.45,
+      "label": "SOHO -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -14.29,
+            "contribution_score": -188.74
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": -10,
+            "contribution_score": -137.13
+          },
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -118.63
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BBMD",
+      "name": "PT Bank Mestika Dharma Tbk",
+      "change_pct": -3.66,
+      "move_30min": -3.66,
+      "label": "BBMD -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -14.29,
+            "contribution_score": -188.74
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": -10,
+            "contribution_score": -137.13
+          },
+          {
+            "ticker": "BRNA",
+            "change_pct": -12.9,
+            "contribution_score": -118.63
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T07:30:38.232Z",
       "status": "active",
       "summary": null
     }
