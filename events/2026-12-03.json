@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T03:45:38.656Z",
+  "generated_at": "2026-12-03T04:00:38.275Z",
   "events": [
     {
       "type": "breadth_up",
@@ -2680,23 +2680,23 @@
           {
             "ticker": "BRNA",
             "change_pct": -12.9,
-            "contribution_score": -109.31
-          },
-          {
-            "ticker": "BAUT",
-            "change_pct": -8,
-            "contribution_score": -87.74
+            "contribution_score": -110.57
           },
           {
             "ticker": "BNLI",
             "change_pct": -6.96,
             "contribution_score": -72.73
+          },
+          {
+            "ticker": "TRIN",
+            "change_pct": -4.4,
+            "contribution_score": -62.15
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T03:45:38.656Z",
+      "detected_at": "2026-12-03T04:00:38.275Z",
       "status": "active",
       "summary": null
     },
@@ -2705,8 +2705,8 @@
       "ticker": "ARTA",
       "name": "PT Arthavest Tbk",
       "change_pct": 12.66,
-      "move_30min": 12.66,
-      "label": "ARTA +12.7% dalam 30 menit",
+      "move_30min": 11.79,
+      "label": "ARTA +11.8% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -2722,24 +2722,24 @@
         "tickers": [
           {
             "ticker": "PIPA",
-            "change_pct": 19.23,
-            "contribution_score": 343.37
+            "change_pct": 21.79,
+            "contribution_score": 392.87
           },
           {
             "ticker": "VOKS",
             "change_pct": 22.12,
-            "contribution_score": 324.79
+            "contribution_score": 325.25
           },
           {
-            "ticker": "GZCO",
-            "change_pct": 10.08,
-            "contribution_score": 164.3
+            "ticker": "BTEK",
+            "change_pct": 10,
+            "contribution_score": 158.45
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T03:45:38.656Z",
+      "detected_at": "2026-12-03T04:00:38.275Z",
       "status": "active",
       "summary": null
     },
@@ -2766,23 +2766,66 @@
           {
             "ticker": "BRNA",
             "change_pct": -12.9,
-            "contribution_score": -109.31
-          },
-          {
-            "ticker": "BAUT",
-            "change_pct": -8,
-            "contribution_score": -87.74
+            "contribution_score": -110.57
           },
           {
             "ticker": "BNLI",
             "change_pct": -6.96,
             "contribution_score": -72.73
+          },
+          {
+            "ticker": "TRIN",
+            "change_pct": -4.4,
+            "contribution_score": -62.15
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-03T03:45:38.656Z",
+      "detected_at": "2026-12-03T04:00:38.275Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "SSIA",
+      "name": "PT Surya Semesta Internusa Tbk",
+      "change_pct": 8.68,
+      "move_30min": 7.69,
+      "label": "SSIA +7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": 21.79,
+            "contribution_score": 392.87
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 22.12,
+            "contribution_score": 325.25
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 10,
+            "contribution_score": 158.45
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-03T04:00:38.275Z",
       "status": "active",
       "summary": null
     }
