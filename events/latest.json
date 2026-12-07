@@ -1,4 +1,208 @@
 {
   "generated_at": "2026-12-07T04:45:51.477Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -72.8,
+      "label": "72% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.37
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -94.02
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:45:51.477Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T02:00:51.526Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "CPRO",
+      "name": "PT Central Proteina Prima Tbk",
+      "change_pct": -3.03,
+      "move_30min": -3.03,
+      "label": "CPRO -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.37
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -94.02
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:45:51.477Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ASMI",
+      "name": "ASMI",
+      "change_pct": -4.55,
+      "move_30min": -4.55,
+      "label": "ASMI -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.37
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -94.02
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:45:51.477Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "AGRS",
+      "name": "PT Bank IBK Indonesia Tbk",
+      "change_pct": 1.82,
+      "move_30min": -5.08,
+      "label": "AGRS -5.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 22.47,
+            "contribution_score": 363.23
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 15.97,
+            "contribution_score": 219.54
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 167.13
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:45:51.477Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
