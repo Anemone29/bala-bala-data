@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T03:30:51.687Z",
+  "generated_at": "2026-12-07T03:45:51.440Z",
   "events": [
     {
       "type": "breadth_up",
@@ -3349,9 +3349,9 @@
       "type": "rapid_down",
       "ticker": "POLI",
       "name": "POLI",
-      "change_pct": 0.83,
-      "move_30min": -3.94,
-      "label": "POLI -3.9% dalam 30 menit",
+      "change_pct": 1.65,
+      "move_30min": -3.15,
+      "label": "POLI -3.1% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -3367,24 +3367,24 @@
         "tickers": [
           {
             "ticker": "TYRE",
-            "change_pct": 20.22,
-            "contribution_score": 322.67
+            "change_pct": 16.85,
+            "contribution_score": 266.97
           },
           {
             "ticker": "ASPI",
-            "change_pct": 13.19,
-            "contribution_score": 177.55
+            "change_pct": 13.89,
+            "contribution_score": 188.45
           },
           {
             "ticker": "CFIN",
-            "change_pct": 11.9,
-            "contribution_score": 176.02
+            "change_pct": 11.31,
+            "contribution_score": 168.19
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-07T03:30:51.687Z",
+      "detected_at": "2026-12-07T03:45:51.440Z",
       "status": "active",
       "summary": null
     },
@@ -3409,25 +3409,369 @@
         ],
         "tickers": [
           {
+            "ticker": "BRPT",
+            "change_pct": -6.08,
+            "contribution_score": -97.24
+          },
+          {
             "ticker": "PIPA",
             "change_pct": -6.52,
-            "contribution_score": -93.25
+            "contribution_score": -93.44
           },
           {
             "ticker": "DOID",
             "change_pct": -6.8,
-            "contribution_score": -89.71
-          },
-          {
-            "ticker": "BMTR",
-            "change_pct": -6.41,
-            "contribution_score": -88.04
+            "contribution_score": -89.79
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-07T03:30:51.687Z",
+      "detected_at": "2026-12-07T03:45:51.440Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TYRE",
+      "name": "King Tire Indonesia Tbk.",
+      "change_pct": 16.85,
+      "move_30min": -3.7,
+      "label": "TYRE -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 16.85,
+            "contribution_score": 266.97
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.89,
+            "contribution_score": 188.45
+          },
+          {
+            "ticker": "CFIN",
+            "change_pct": 11.31,
+            "contribution_score": 168.19
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T03:45:51.440Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 11.11,
+      "move_30min": 11.11,
+      "label": "TAXI +11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 16.85,
+            "contribution_score": 266.97
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.89,
+            "contribution_score": 188.45
+          },
+          {
+            "ticker": "CFIN",
+            "change_pct": 11.31,
+            "contribution_score": 168.19
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T03:45:51.440Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "KICI",
+      "name": "PT Kedaung Indah Can Tbk",
+      "change_pct": 8.91,
+      "move_30min": 10,
+      "label": "KICI +10.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 16.85,
+            "contribution_score": 266.97
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.89,
+            "contribution_score": 188.45
+          },
+          {
+            "ticker": "CFIN",
+            "change_pct": 11.31,
+            "contribution_score": 168.19
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T03:45:51.440Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "SIPD",
+      "name": "PT Sreeya Sewu Indonesia Tbk",
+      "change_pct": 15.57,
+      "move_30min": 13.71,
+      "label": "SIPD +13.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 16.85,
+            "contribution_score": 266.97
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.89,
+            "contribution_score": 188.45
+          },
+          {
+            "ticker": "CFIN",
+            "change_pct": 11.31,
+            "contribution_score": 168.19
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T03:45:51.440Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SAPX",
+      "name": "SAPX",
+      "change_pct": -4.26,
+      "move_30min": -3.57,
+      "label": "SAPX -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.08,
+            "contribution_score": -97.24
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -93.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -89.79
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T03:45:51.440Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOLD",
+      "name": "GOLD",
+      "change_pct": -1.55,
+      "move_30min": -5.22,
+      "label": "GOLD -5.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.08,
+            "contribution_score": -97.24
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -93.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -89.79
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T03:45:51.440Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ALDO",
+      "name": "PT Alkindo Naratama Tbk",
+      "change_pct": -3.9,
+      "move_30min": -3.61,
+      "label": "ALDO -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.08,
+            "contribution_score": -97.24
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -93.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -89.79
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T03:45:51.440Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TRUS",
+      "name": "Trust Finance Indonesia Tbk",
+      "change_pct": -2.81,
+      "move_30min": -8.47,
+      "label": "TRUS -8.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.08,
+            "contribution_score": -97.24
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -93.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -89.79
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T03:45:51.440Z",
       "status": "active",
       "summary": null
     }
