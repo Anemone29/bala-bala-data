@@ -1,4 +1,207 @@
 {
   "generated_at": "2026-12-07T07:45:51.688Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -75.2,
+      "label": "75% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -113.72
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": -7.02,
+            "contribution_score": -103.78
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -94.55
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T07:45:51.688Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -72.8,
+      "label": "70% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.49
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.72
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T02:00:51.526Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BLTA",
+      "name": "PT Berlian Laju Tanker Tbk",
+      "change_pct": -3.45,
+      "move_30min": -3.45,
+      "label": "BLTA -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -113.72
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": -7.02,
+            "contribution_score": -103.78
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -94.55
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T07:45:51.688Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MLPT",
+      "name": "PT Multipolar Technology Tbk",
+      "change_pct": -4.35,
+      "move_30min": -7.23,
+      "label": "MLPT -7.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -113.72
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": -7.02,
+            "contribution_score": -103.78
+          },
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -94.55
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T07:45:51.688Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
