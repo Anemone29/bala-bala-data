@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T04:45:51.477Z",
+  "generated_at": "2026-12-07T05:00:51.660Z",
   "events": [
     {
       "type": "breadth_up",
@@ -4465,49 +4465,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "WEGE",
-      "name": "WEGE",
-      "change_pct": 0,
-      "move_30min": -3.33,
-      "label": "WEGE -3.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "TYRE",
-            "change_pct": 20.22,
-            "contribution_score": 324.71
-          },
-          {
-            "ticker": "ASPI",
-            "change_pct": 13.89,
-            "contribution_score": 189.18
-          },
-          {
-            "ticker": "CFIN",
-            "change_pct": 11.31,
-            "contribution_score": 168.8
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-07T04:30:51.834Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "TFAS",
       "name": "PT Telefast Indonesia Tbk",
       "change_pct": -0.79,
@@ -4718,48 +4675,6 @@
         "macro_active": null
       },
       "detected_at": "2026-12-07T04:30:51.834Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -72.8,
-      "label": "72% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "INPS",
-            "change_pct": -9.73,
-            "contribution_score": -101.13
-          },
-          {
-            "ticker": "PPRO",
-            "change_pct": -7.69,
-            "contribution_score": -97.37
-          },
-          {
-            "ticker": "PIPA",
-            "change_pct": -6.52,
-            "contribution_score": -94.02
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-07T04:45:51.477Z",
       "status": "active",
       "summary": null
     },
@@ -5023,11 +4938,11 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "SIPD",
-      "name": "PT Sreeya Sewu Indonesia Tbk",
-      "change_pct": -0.82,
-      "move_30min": -3.2,
-      "label": "SIPD -3.2% dalam 30 menit",
+      "ticker": "WEGE",
+      "name": "WEGE",
+      "change_pct": -3.45,
+      "move_30min": -3.45,
+      "label": "WEGE -3.4% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -5049,18 +4964,404 @@
           {
             "ticker": "PPRO",
             "change_pct": -7.69,
-            "contribution_score": -97.37
+            "contribution_score": -97.49
           },
           {
-            "ticker": "PIPA",
-            "change_pct": -6.52,
-            "contribution_score": -94.02
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.72
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-07T04:45:51.477Z",
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -72.8,
+      "label": "70% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.49
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.72
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SIPD",
+      "name": "PT Sreeya Sewu Indonesia Tbk",
+      "change_pct": 2.46,
+      "move_30min": -7.41,
+      "label": "SIPD -7.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 24.72,
+            "contribution_score": 402.14
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.89,
+            "contribution_score": 189.61
+          },
+          {
+            "ticker": "CFIN",
+            "change_pct": 11.31,
+            "contribution_score": 169.32
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": 0,
+      "move_30min": -3.23,
+      "label": "NETV -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 24.72,
+            "contribution_score": 402.14
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.89,
+            "contribution_score": 189.61
+          },
+          {
+            "ticker": "CFIN",
+            "change_pct": 11.31,
+            "contribution_score": 169.32
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PURA",
+      "name": "PT Surya Pertiwi Tbk",
+      "change_pct": -3.85,
+      "move_30min": -3.85,
+      "label": "PURA -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.49
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.72
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": -7.69,
+      "move_30min": -7.69,
+      "label": "PPRO -7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.49
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.72
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": 0,
+      "move_30min": -3.33,
+      "label": "ANDI -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 24.72,
+            "contribution_score": 402.14
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.89,
+            "contribution_score": 189.61
+          },
+          {
+            "ticker": "CFIN",
+            "change_pct": 11.31,
+            "contribution_score": 169.32
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BABP",
+      "name": "PT Bank MNC Internasional Tbk",
+      "change_pct": -4.35,
+      "move_30min": -4.35,
+      "label": "BABP -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.49
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.72
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BOLT",
+      "name": "BOLT",
+      "change_pct": 7.48,
+      "move_30min": 7.48,
+      "label": "BOLT +7.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 24.72,
+            "contribution_score": 402.14
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.89,
+            "contribution_score": 189.61
+          },
+          {
+            "ticker": "CFIN",
+            "change_pct": 11.31,
+            "contribution_score": 169.32
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NFCX",
+      "name": "PT NFC Indonesia Tbk",
+      "change_pct": -4.69,
+      "move_30min": -4.39,
+      "label": "NFCX -4.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.49
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.72
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
       "status": "active",
       "summary": null
     }
