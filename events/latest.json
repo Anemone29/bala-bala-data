@@ -1,4 +1,207 @@
 {
   "generated_at": "2026-12-07T07:00:51.990Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -73.3,
+      "label": "73% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -94.26
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.91
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -5.41,
+            "contribution_score": -90.7
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T07:00:51.990Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -72.8,
+      "label": "70% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.49
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.72
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T05:00:51.660Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T02:00:51.526Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": 8.33,
+      "label": "PPRO +8.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 23.6,
+            "contribution_score": 383.81
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 17.36,
+            "contribution_score": 240.38
+          },
+          {
+            "ticker": "BAJA",
+            "change_pct": 14.29,
+            "contribution_score": 194.37
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T07:00:51.990Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BOLT",
+      "name": "BOLT",
+      "change_pct": -2.72,
+      "move_30min": -5.88,
+      "label": "BOLT -5.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PIPA",
+            "change_pct": -6.52,
+            "contribution_score": -94.26
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -6.8,
+            "contribution_score": -90.91
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -5.41,
+            "contribution_score": -90.7
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T07:00:51.990Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
