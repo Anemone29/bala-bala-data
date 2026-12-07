@@ -1,4 +1,208 @@
 {
   "generated_at": "2026-12-07T04:15:51.451Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -72.8,
+      "label": "73% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T02:00:51.526Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PURA",
+      "name": "PT Surya Pertiwi Tbk",
+      "change_pct": -3.85,
+      "move_30min": -3.85,
+      "label": "PURA -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": 0,
+      "move_30min": -3.33,
+      "label": "ANDI -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 19.1,
+            "contribution_score": 305.77
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.19,
+            "contribution_score": 178.87
+          },
+          {
+            "ticker": "SHID",
+            "change_pct": 13.39,
+            "contribution_score": 169.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BAPI",
+      "name": "BAPI",
+      "change_pct": -6.25,
+      "move_30min": -6.25,
+      "label": "BAPI -6.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }

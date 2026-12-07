@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T04:00:51.578Z",
+  "generated_at": "2026-12-07T04:15:51.451Z",
   "events": [
     {
       "type": "breadth_up",
@@ -3840,24 +3840,24 @@
         "tickers": [
           {
             "ticker": "BRPT",
-            "change_pct": -6.08,
-            "contribution_score": -97.53
+            "change_pct": -6.76,
+            "contribution_score": -110.83
           },
           {
-            "ticker": "PIPA",
-            "change_pct": -6.52,
-            "contribution_score": -93.59
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
           },
           {
-            "ticker": "BMTR",
-            "change_pct": -6.41,
-            "contribution_score": -88.11
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-07T04:00:51.578Z",
+      "detected_at": "2026-12-07T04:15:51.451Z",
       "status": "active",
       "summary": null
     },
@@ -3883,24 +3883,24 @@
         "tickers": [
           {
             "ticker": "TYRE",
-            "change_pct": 20.22,
-            "contribution_score": 323.7
+            "change_pct": 19.1,
+            "contribution_score": 305.77
           },
           {
             "ticker": "ASPI",
             "change_pct": 13.19,
-            "contribution_score": 178.76
+            "contribution_score": 178.87
           },
           {
-            "ticker": "CFIN",
-            "change_pct": 11.31,
-            "contribution_score": 168.39
+            "ticker": "SHID",
+            "change_pct": 13.39,
+            "contribution_score": 169.62
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-07T04:00:51.578Z",
+      "detected_at": "2026-12-07T04:15:51.451Z",
       "status": "active",
       "summary": null
     },
@@ -3926,24 +3926,625 @@
         "tickers": [
           {
             "ticker": "BRPT",
-            "change_pct": -6.08,
-            "contribution_score": -97.53
+            "change_pct": -6.76,
+            "contribution_score": -110.83
           },
           {
-            "ticker": "PIPA",
-            "change_pct": -6.52,
-            "contribution_score": -93.59
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
           },
           {
-            "ticker": "BMTR",
-            "change_pct": -6.41,
-            "contribution_score": -88.11
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-07T04:00:51.578Z",
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -72.8,
+      "label": "73% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": -7.69,
+      "move_30min": -7.69,
+      "label": "PPRO -7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BAUT",
+      "name": "PT Mitra Pinasthika Mustika Tbk",
+      "change_pct": -4.17,
+      "move_30min": -4.17,
+      "label": "BAUT -4.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "KICI",
+      "name": "PT Kedaung Indah Can Tbk",
+      "change_pct": 1.98,
+      "move_30min": -6.36,
+      "label": "KICI -6.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 19.1,
+            "contribution_score": 305.77
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.19,
+            "contribution_score": 178.87
+          },
+          {
+            "ticker": "SHID",
+            "change_pct": 13.39,
+            "contribution_score": 169.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "DEPO",
+      "name": "PT Caturkarda Depo Bangunan Tbk",
+      "change_pct": 0,
+      "move_30min": -4.33,
+      "label": "DEPO -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 19.1,
+            "contribution_score": 305.77
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.19,
+            "contribution_score": 178.87
+          },
+          {
+            "ticker": "SHID",
+            "change_pct": 13.39,
+            "contribution_score": 169.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WTON",
+      "name": "PT Wijaya Karya Beton Tbk",
+      "change_pct": -1.61,
+      "move_30min": -3.17,
+      "label": "WTON -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "INPS",
+      "name": "Indah Prakasa Sentosa Tbk.",
+      "change_pct": -9.73,
+      "move_30min": -11.87,
+      "label": "INPS -11.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BABP",
+      "name": "PT Bank MNC Internasional Tbk",
+      "change_pct": -4.35,
+      "move_30min": -4.35,
+      "label": "BABP -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WEGE",
+      "name": "WEGE",
+      "change_pct": 0,
+      "move_30min": -3.33,
+      "label": "WEGE -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 19.1,
+            "contribution_score": 305.77
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.19,
+            "contribution_score": 178.87
+          },
+          {
+            "ticker": "SHID",
+            "change_pct": 13.39,
+            "contribution_score": 169.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SIPD",
+      "name": "PT Sreeya Sewu Indonesia Tbk",
+      "change_pct": 2.46,
+      "move_30min": -11.35,
+      "label": "SIPD -11.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 19.1,
+            "contribution_score": 305.77
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.19,
+            "contribution_score": 178.87
+          },
+          {
+            "ticker": "SHID",
+            "change_pct": 13.39,
+            "contribution_score": 169.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "LPCK",
+      "name": "PT Lippo Cikarang Tbk",
+      "change_pct": -2.88,
+      "move_30min": -3.28,
+      "label": "LPCK -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NFCX",
+      "name": "PT NFC Indonesia Tbk",
+      "change_pct": -3.12,
+      "move_30min": -3.13,
+      "label": "NFCX -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "POLU",
+      "name": "POLU",
+      "change_pct": 4.63,
+      "move_30min": 7.28,
+      "label": "POLU +7.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TYRE",
+            "change_pct": 19.1,
+            "contribution_score": 305.77
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": 13.19,
+            "contribution_score": 178.87
+          },
+          {
+            "ticker": "SHID",
+            "change_pct": 13.39,
+            "contribution_score": 169.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OMRE",
+      "name": "PT Indonesia Prima Property Tbk",
+      "change_pct": -5.18,
+      "move_30min": -3.17,
+      "label": "OMRE -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.76,
+            "contribution_score": -110.83
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.73,
+            "contribution_score": -101.13
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -97.42
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-07T04:15:51.451Z",
       "status": "active",
       "summary": null
     }
