@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-08T02:45:43.497Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T02:00:43.543Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "DOID",
+      "name": "PT Buma Internasional Grup Tbk",
+      "change_pct": 13.87,
+      "move_30min": 9.86,
+      "label": "DOID +9.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 13.87,
+            "contribution_score": 220.44
+          },
+          {
+            "ticker": "POLA",
+            "change_pct": 11.29,
+            "contribution_score": 188.34
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": 8.33,
+            "contribution_score": 140.25
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T02:45:43.497Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 0,
+      "move_30min": 11.11,
+      "label": "TAXI +11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 13.87,
+            "contribution_score": 220.44
+          },
+          {
+            "ticker": "POLA",
+            "change_pct": 11.29,
+            "contribution_score": 188.34
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": 8.33,
+            "contribution_score": 140.25
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T02:45:43.497Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": 0,
+      "move_30min": -3.33,
+      "label": "NETV -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 13.87,
+            "contribution_score": 220.44
+          },
+          {
+            "ticker": "POLA",
+            "change_pct": 11.29,
+            "contribution_score": 188.34
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": 8.33,
+            "contribution_score": 140.25
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T02:45:43.497Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PUDP",
+      "name": "PUDP",
+      "change_pct": -4.37,
+      "move_30min": -6.19,
+      "label": "PUDP -6.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.28,
+            "contribution_score": -73.03
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -4.55,
+            "contribution_score": -51.58
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -4.11,
+            "contribution_score": -51.52
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T02:45:43.497Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
