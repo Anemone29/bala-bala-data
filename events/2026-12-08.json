@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T08:00:43.664Z",
+  "generated_at": "2026-12-08T08:15:43.193Z",
   "events": [
     {
       "type": "breadth_up",
@@ -3863,49 +3863,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "POLA",
-      "name": "POLA",
-      "change_pct": 2.42,
-      "move_30min": -7.41,
-      "label": "POLA -7.4% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "DOID",
-            "change_pct": 30.66,
-            "contribution_score": 563.25
-          },
-          {
-            "ticker": "PPRO",
-            "change_pct": 16.67,
-            "contribution_score": 308.48
-          },
-          {
-            "ticker": "DEWA",
-            "change_pct": 6.06,
-            "contribution_score": 113.46
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-08T08:00:43.664Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "TRIN",
       "name": "TRIN",
       "change_pct": -6.06,
@@ -4809,11 +4766,11 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "BSIM",
-      "name": "PT Bank Sinarmas Tbk",
-      "change_pct": -1.35,
-      "move_30min": -3.31,
-      "label": "BSIM -3.3% dalam 30 menit",
+      "ticker": "POLA",
+      "name": "POLA",
+      "change_pct": 2.42,
+      "move_30min": -3.15,
+      "label": "POLA -3.1% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -4828,25 +4785,68 @@
         ],
         "tickers": [
           {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -143.54
+          },
+          {
+            "ticker": "PANI",
+            "change_pct": -7.55,
+            "contribution_score": -88.58
+          },
+          {
             "ticker": "FPNI",
             "change_pct": -6.73,
-            "contribution_score": -79.85
-          },
-          {
-            "ticker": "ASPI",
-            "change_pct": -6.47,
-            "contribution_score": -73.32
-          },
-          {
-            "ticker": "LUCK",
-            "change_pct": -5.62,
-            "contribution_score": -69.02
+            "contribution_score": -79.91
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-08T08:00:43.664Z",
+      "detected_at": "2026-12-08T08:15:43.193Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BSIM",
+      "name": "PT Bank Sinarmas Tbk",
+      "change_pct": -2.7,
+      "move_30min": -4.64,
+      "label": "BSIM -4.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -143.54
+          },
+          {
+            "ticker": "PANI",
+            "change_pct": -7.55,
+            "contribution_score": -88.58
+          },
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -79.91
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:15:43.193Z",
       "status": "active",
       "summary": null
     },
@@ -4855,8 +4855,8 @@
       "ticker": "BOLT",
       "name": "BOLT",
       "change_pct": 0,
-      "move_30min": -4.64,
-      "label": "BOLT -4.6% dalam 30 menit",
+      "move_30min": -4,
+      "label": "BOLT -4.0% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -4872,24 +4872,196 @@
         "tickers": [
           {
             "ticker": "DOID",
-            "change_pct": 30.66,
-            "contribution_score": 563.25
+            "change_pct": 29.93,
+            "contribution_score": 550.08
           },
           {
             "ticker": "PPRO",
-            "change_pct": 16.67,
-            "contribution_score": 308.48
+            "change_pct": 8.33,
+            "contribution_score": 150.12
           },
           {
             "ticker": "DEWA",
             "change_pct": 6.06,
-            "contribution_score": 113.46
+            "contribution_score": 113.48
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-08T08:00:43.664Z",
+      "detected_at": "2026-12-08T08:15:43.193Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": -10,
+      "move_30min": -10,
+      "label": "BTEK -10.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -143.54
+          },
+          {
+            "ticker": "PANI",
+            "change_pct": -7.55,
+            "contribution_score": -88.58
+          },
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -79.91
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:15:43.193Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "CPRO",
+      "name": "PT Central Proteina Prima Tbk",
+      "change_pct": 0,
+      "move_30min": -3.03,
+      "label": "CPRO -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 29.93,
+            "contribution_score": 550.08
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": 8.33,
+            "contribution_score": 150.12
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": 6.06,
+            "contribution_score": 113.48
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:15:43.193Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BABP",
+      "name": "PT Bank MNC Internasional Tbk",
+      "change_pct": -4.55,
+      "move_30min": -4.55,
+      "label": "BABP -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -143.54
+          },
+          {
+            "ticker": "PANI",
+            "change_pct": -7.55,
+            "contribution_score": -88.58
+          },
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -79.91
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:15:43.193Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "LAPD",
+      "name": "PT Leyand International Tbk",
+      "change_pct": 0,
+      "move_30min": -7.32,
+      "label": "LAPD -7.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 29.93,
+            "contribution_score": 550.08
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": 8.33,
+            "contribution_score": 150.12
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": 6.06,
+            "contribution_score": 113.48
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:15:43.193Z",
       "status": "active",
       "summary": null
     }
