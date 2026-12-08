@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T02:45:43.497Z",
+  "generated_at": "2026-12-08T03:00:43.638Z",
   "events": [
     {
       "type": "breadth_up",
@@ -810,49 +810,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "PUDP",
-      "name": "PUDP",
-      "change_pct": -4.37,
-      "move_30min": -6.19,
-      "label": "PUDP -6.2% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "FPNI",
-            "change_pct": -6.28,
-            "contribution_score": -73.03
-          },
-          {
-            "ticker": "ASMI",
-            "change_pct": -4.55,
-            "contribution_score": -51.58
-          },
-          {
-            "ticker": "BMTR",
-            "change_pct": -4.11,
-            "contribution_score": -51.52
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-08T02:45:43.497Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "STAR",
       "name": "STAR",
       "change_pct": -4.96,
@@ -896,6 +853,49 @@
     },
     {
       "type": "rapid_down",
+      "ticker": "PUDP",
+      "name": "PUDP",
+      "change_pct": -4.37,
+      "move_30min": -3.85,
+      "label": "PUDP -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
       "ticker": "BOGA",
       "name": "Apollo Global Interactive Tbk.",
       "change_pct": 0,
@@ -915,25 +915,756 @@
         ],
         "tickers": [
           {
-            "ticker": "DOID",
-            "change_pct": 13.87,
-            "contribution_score": 220.44
-          },
-          {
-            "ticker": "POLA",
-            "change_pct": 11.29,
-            "contribution_score": 188.34
-          },
-          {
             "ticker": "PPRO",
-            "change_pct": 8.33,
-            "contribution_score": 140.25
+            "change_pct": 16.67,
+            "contribution_score": 305.14
+          },
+          {
+            "ticker": "BSWD",
+            "change_pct": 24.7,
+            "contribution_score": 256.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.14,
+            "contribution_score": 214.26
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-08T02:45:43.497Z",
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 16.67,
+      "move_30min": 7.69,
+      "label": "PPRO +7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 305.14
+          },
+          {
+            "ticker": "BSWD",
+            "change_pct": 24.7,
+            "contribution_score": 256.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.14,
+            "contribution_score": 214.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "POLA",
+      "name": "POLA",
+      "change_pct": 10.48,
+      "move_30min": -4.2,
+      "label": "POLA -4.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 305.14
+          },
+          {
+            "ticker": "BSWD",
+            "change_pct": 24.7,
+            "contribution_score": 256.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.14,
+            "contribution_score": 214.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PURA",
+      "name": "PT Surya Pertiwi Tbk",
+      "change_pct": -4,
+      "move_30min": -4,
+      "label": "PURA -4.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "VOKS",
+      "name": "VOKS",
+      "change_pct": 6.96,
+      "move_30min": 7.89,
+      "label": "VOKS +7.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 305.14
+          },
+          {
+            "ticker": "BSWD",
+            "change_pct": 24.7,
+            "contribution_score": 256.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.14,
+            "contribution_score": 214.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": 0,
+      "move_30min": -3.33,
+      "label": "ANDI -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 305.14
+          },
+          {
+            "ticker": "BSWD",
+            "change_pct": 24.7,
+            "contribution_score": 256.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.14,
+            "contribution_score": 214.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 0,
+      "move_30min": -9.09,
+      "label": "BTEK -9.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 305.14
+          },
+          {
+            "ticker": "BSWD",
+            "change_pct": 24.7,
+            "contribution_score": 256.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.14,
+            "contribution_score": 214.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "CPRO",
+      "name": "PT Central Proteina Prima Tbk",
+      "change_pct": 0,
+      "move_30min": -3.03,
+      "label": "CPRO -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 305.14
+          },
+          {
+            "ticker": "BSWD",
+            "change_pct": 24.7,
+            "contribution_score": 256.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.14,
+            "contribution_score": 214.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BSWD",
+      "name": "PT Bank Of India Indonesia Tbk",
+      "change_pct": 24.7,
+      "move_30min": 24.7,
+      "label": "BSWD +24.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 305.14
+          },
+          {
+            "ticker": "BSWD",
+            "change_pct": 24.7,
+            "contribution_score": 256.44
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.14,
+            "contribution_score": 214.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "DART",
+      "name": "DART",
+      "change_pct": -1.71,
+      "move_30min": -3.36,
+      "label": "DART -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ALDO",
+      "name": "PT Alkindo Naratama Tbk",
+      "change_pct": -4.79,
+      "move_30min": -4.79,
+      "label": "ALDO -4.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PORT",
+      "name": "PT Nusantara Pelabuhan Handal Tbk",
+      "change_pct": -0.59,
+      "move_30min": -3.45,
+      "label": "PORT -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOLD",
+      "name": "GOLD",
+      "change_pct": -3.1,
+      "move_30min": -3.1,
+      "label": "GOLD -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "DUTI",
+      "name": "PT Duta Pertiwi Tbk",
+      "change_pct": -3.67,
+      "move_30min": -3.07,
+      "label": "DUTI -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "RANC",
+      "name": "RANC",
+      "change_pct": -3.14,
+      "move_30min": -5,
+      "label": "RANC -5.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GMTD",
+      "name": "PT Gowa Makassar Tourism Development Tbk",
+      "change_pct": -2.19,
+      "move_30min": -3.6,
+      "label": "GMTD -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OMRE",
+      "name": "PT Indonesia Prima Property Tbk",
+      "change_pct": -0.55,
+      "move_30min": -3.7,
+      "label": "OMRE -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANJT",
+      "name": "PT Austindo Nusantara Jaya Tbk",
+      "change_pct": -3.17,
+      "move_30min": -3.17,
+      "label": "ANJT -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -78.92
+          },
+          {
+            "ticker": "BMTR",
+            "change_pct": -5.48,
+            "contribution_score": -69.17
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -4,
+            "contribution_score": -53.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T03:00:43.638Z",
       "status": "active",
       "summary": null
     }
