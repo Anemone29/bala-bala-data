@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-08T08:00:43.664Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T02:00:43.543Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "POLA",
+      "name": "POLA",
+      "change_pct": 2.42,
+      "move_30min": -7.41,
+      "label": "POLA -7.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 30.66,
+            "contribution_score": 563.25
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 308.48
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": 6.06,
+            "contribution_score": 113.46
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:00:43.664Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TRIN",
+      "name": "TRIN",
+      "change_pct": -6.06,
+      "move_30min": -3.68,
+      "label": "TRIN -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -79.85
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -6.47,
+            "contribution_score": -73.32
+          },
+          {
+            "ticker": "LUCK",
+            "change_pct": -5.62,
+            "contribution_score": -69.02
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:00:43.664Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "VIVA",
+      "name": "PT Visi Media Asia Tbk",
+      "change_pct": -3.57,
+      "move_30min": -6.9,
+      "label": "VIVA -6.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FPNI",
+            "change_pct": -6.73,
+            "contribution_score": -79.85
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -6.47,
+            "contribution_score": -73.32
+          },
+          {
+            "ticker": "LUCK",
+            "change_pct": -5.62,
+            "contribution_score": -69.02
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:00:43.664Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BSWD",
+      "name": "PT Bank Of India Indonesia Tbk",
+      "change_pct": 1.94,
+      "move_30min": -4.54,
+      "label": "BSWD -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "DOID",
+            "change_pct": 30.66,
+            "contribution_score": 563.25
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": 16.67,
+            "contribution_score": 308.48
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": 6.06,
+            "contribution_score": 113.46
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-08T08:00:43.664Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
