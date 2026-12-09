@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T03:30:43.245Z",
+  "generated_at": "2026-12-09T03:45:43.629Z",
   "events": [
     {
       "type": "breadth_up",
@@ -3260,48 +3260,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -81.3,
-      "label": "81% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASPI",
-            "change_pct": -12.94,
-            "contribution_score": -137.68
-          },
-          {
-            "ticker": "ASMI",
-            "change_pct": -9.09,
-            "contribution_score": -123.75
-          },
-          {
-            "ticker": "PURA",
-            "change_pct": -8,
-            "contribution_score": -109.32
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-09T03:30:43.245Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "VIVA",
       "name": "PT Visi Media Asia Tbk",
@@ -3647,49 +3605,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "GOTO",
-      "name": "PT GoTo Gojek Tokopedia Tbk",
-      "change_pct": 0,
-      "move_30min": -3.7,
-      "label": "GOTO -3.7% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "TAXI",
-            "change_pct": 11.11,
-            "contribution_score": 159.6
-          },
-          {
-            "ticker": "PICO",
-            "change_pct": 5.71,
-            "contribution_score": 83.27
-          },
-          {
-            "ticker": "BCAP",
-            "change_pct": 5.26,
-            "contribution_score": 65.31
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-09T03:30:43.245Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "HRME",
       "name": "Menteng Heritage Realty Tbk.",
       "change_pct": 3.85,
@@ -3733,97 +3648,11 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "NETV",
-      "name": "PT MDTV Media Technologies Tbk",
-      "change_pct": -3.45,
-      "move_30min": -3.45,
-      "label": "NETV -3.4% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASPI",
-            "change_pct": -12.94,
-            "contribution_score": -137.68
-          },
-          {
-            "ticker": "ASMI",
-            "change_pct": -9.09,
-            "contribution_score": -123.75
-          },
-          {
-            "ticker": "PURA",
-            "change_pct": -8,
-            "contribution_score": -109.32
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-09T03:30:43.245Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "ANDI",
       "name": "PT Andira Agro, Tbk",
       "change_pct": -3.33,
       "move_30min": -3.33,
       "label": "ANDI -3.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASPI",
-            "change_pct": -12.94,
-            "contribution_score": -137.68
-          },
-          {
-            "ticker": "ASMI",
-            "change_pct": -9.09,
-            "contribution_score": -123.75
-          },
-          {
-            "ticker": "PURA",
-            "change_pct": -8,
-            "contribution_score": -109.32
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-09T03:30:43.245Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "PBSA",
-      "name": "PT Paramita Bangun Sarana Tbk",
-      "change_pct": -3.73,
-      "move_30min": -3.13,
-      "label": "PBSA -3.1% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -3900,6 +3729,435 @@
         "macro_active": null
       },
       "detected_at": "2026-12-09T03:30:43.245Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -81.3,
+      "label": "80% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -137.95
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -134.96
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -9.09,
+            "contribution_score": -123.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "change_pct": 0,
+      "move_30min": -3.7,
+      "label": "GOTO -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "VINS",
+            "change_pct": 14.66,
+            "contribution_score": 206.02
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 159.77
+          },
+          {
+            "ticker": "HRME",
+            "change_pct": 5.77,
+            "contribution_score": 91.93
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": -3.45,
+      "move_30min": -3.45,
+      "label": "NETV -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -137.95
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -134.96
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -9.09,
+            "contribution_score": -123.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PBSA",
+      "name": "PT Paramita Bangun Sarana Tbk",
+      "change_pct": -3.73,
+      "move_30min": -3.13,
+      "label": "PBSA -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -137.95
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -134.96
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -9.09,
+            "contribution_score": -123.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": -7.69,
+      "move_30min": -7.69,
+      "label": "PPRO -7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -137.95
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -134.96
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -9.09,
+            "contribution_score": -123.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PICO",
+      "name": "PT Pelangi Indah Canindo Tbk",
+      "change_pct": 2.86,
+      "move_30min": -5.88,
+      "label": "PICO -5.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "VINS",
+            "change_pct": 14.66,
+            "contribution_score": 206.02
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 159.77
+          },
+          {
+            "ticker": "HRME",
+            "change_pct": 5.77,
+            "contribution_score": 91.93
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "VINS",
+      "name": "VINS",
+      "change_pct": 14.66,
+      "move_30min": 12.71,
+      "label": "VINS +12.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "VINS",
+            "change_pct": 14.66,
+            "contribution_score": 206.02
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 159.77
+          },
+          {
+            "ticker": "HRME",
+            "change_pct": 5.77,
+            "contribution_score": 91.93
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": -10,
+      "move_30min": -10,
+      "label": "BTEK -10.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -137.95
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -134.96
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -9.09,
+            "contribution_score": -123.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BBLD",
+      "name": "BBLD",
+      "change_pct": 3.64,
+      "move_30min": -3.39,
+      "label": "BBLD -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "VINS",
+            "change_pct": 14.66,
+            "contribution_score": 206.02
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 159.77
+          },
+          {
+            "ticker": "HRME",
+            "change_pct": 5.77,
+            "contribution_score": 91.93
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MMLP",
+      "name": "PT Mega Manunggal Property Tbk",
+      "change_pct": -3.36,
+      "move_30min": -3.36,
+      "label": "MMLP -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -137.95
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -134.96
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -9.09,
+            "contribution_score": -123.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T03:45:43.629Z",
       "status": "active",
       "summary": null
     }
