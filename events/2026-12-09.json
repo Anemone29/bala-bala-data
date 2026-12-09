@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T07:00:43.494Z",
+  "generated_at": "2026-12-09T07:15:00.000Z",
   "events": [
     {
       "type": "breadth_up",
@@ -6398,48 +6398,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -89.2,
-      "label": "89% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "GOTO",
-            "change_pct": -7.41,
-            "contribution_score": -139.63
-          },
-          {
-            "ticker": "ASPI",
-            "change_pct": -12.94,
-            "contribution_score": -138.47
-          },
-          {
-            "ticker": "BTEK",
-            "change_pct": -10,
-            "contribution_score": -137.36
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-09T07:00:43.494Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_up",
       "ticker": "BAPI",
       "name": "BAPI",
@@ -6866,6 +6824,43 @@
         "macro_active": null
       },
       "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -95.2,
+      "label": "95% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "name": "Financial Services",
+            "avg_change_pct": -1.38
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ARTO",
+            "change_pct": -4.63,
+            "contribution_score": -55.34
+          },
+          {
+            "ticker": "BBHI",
+            "change_pct": -4.35,
+            "contribution_score": -43.6
+          },
+          {
+            "ticker": "BBYB",
+            "change_pct": -3.07,
+            "contribution_score": -41.82
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:15:00.000Z",
       "status": "active",
       "summary": null
     }
