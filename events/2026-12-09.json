@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T04:30:47.570Z",
+  "generated_at": "2026-12-09T04:45:43.430Z",
   "events": [
     {
       "type": "breadth_up",
@@ -4937,48 +4937,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -84.8,
-      "label": "84% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASPI",
-            "change_pct": -12.94,
-            "contribution_score": -138.21
-          },
-          {
-            "ticker": "PPRO",
-            "change_pct": -7.69,
-            "contribution_score": -112.31
-          },
-          {
-            "ticker": "BAUT",
-            "change_pct": -8.33,
-            "contribution_score": -110.41
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-09T04:30:47.570Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "BVIC",
       "name": "PT Bank Victoria International Tbk",
@@ -5195,49 +5153,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "NETV",
-      "name": "PT MDTV Media Technologies Tbk",
-      "change_pct": -6.9,
-      "move_30min": -3.57,
-      "label": "NETV -3.6% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASPI",
-            "change_pct": -12.94,
-            "contribution_score": -138.21
-          },
-          {
-            "ticker": "PPRO",
-            "change_pct": -7.69,
-            "contribution_score": -112.31
-          },
-          {
-            "ticker": "BAUT",
-            "change_pct": -8.33,
-            "contribution_score": -110.41
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-09T04:30:47.570Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "IPTV",
       "name": "PT MNC Vision Networks Tbk",
       "change_pct": 0,
@@ -5362,6 +5277,349 @@
         "macro_active": null
       },
       "detected_at": "2026-12-09T04:30:47.570Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -86.4,
+      "label": "86% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TRIN",
+            "change_pct": -10.91,
+            "contribution_score": -149.29
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.21
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -8.33,
+            "contribution_score": -133.27
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T04:45:43.430Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": -6.9,
+      "move_30min": -6.9,
+      "label": "NETV -6.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TRIN",
+            "change_pct": -10.91,
+            "contribution_score": -149.29
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.21
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -8.33,
+            "contribution_score": -133.27
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T04:45:43.430Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PURA",
+      "name": "PT Surya Pertiwi Tbk",
+      "change_pct": -8,
+      "move_30min": -4.17,
+      "label": "PURA -4.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TRIN",
+            "change_pct": -10.91,
+            "contribution_score": -149.29
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.21
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -8.33,
+            "contribution_score": -133.27
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T04:45:43.430Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "VOKS",
+      "name": "VOKS",
+      "change_pct": -2.5,
+      "move_30min": -3.31,
+      "label": "VOKS -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TRIN",
+            "change_pct": -10.91,
+            "contribution_score": -149.29
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.21
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -8.33,
+            "contribution_score": -133.27
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T04:45:43.430Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "DEPO",
+      "name": "PT Caturkarda Depo Bangunan Tbk",
+      "change_pct": -5.5,
+      "move_30min": -3.57,
+      "label": "DEPO -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TRIN",
+            "change_pct": -10.91,
+            "contribution_score": -149.29
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.21
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -8.33,
+            "contribution_score": -133.27
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T04:45:43.430Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ATIC",
+      "name": "ATIC",
+      "change_pct": -4.17,
+      "move_30min": -3.16,
+      "label": "ATIC -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TRIN",
+            "change_pct": -10.91,
+            "contribution_score": -149.29
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.21
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -8.33,
+            "contribution_score": -133.27
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T04:45:43.430Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NIRO",
+      "name": "NIRO",
+      "change_pct": -2.4,
+      "move_30min": -3.94,
+      "label": "NIRO -3.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TRIN",
+            "change_pct": -10.91,
+            "contribution_score": -149.29
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.21
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -8.33,
+            "contribution_score": -133.27
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T04:45:43.430Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MASB",
+      "name": "PT Bank Multiarta Sentosa Tbk",
+      "change_pct": 4.98,
+      "move_30min": -3.33,
+      "label": "MASB -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 168.74
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 6.03,
+            "contribution_score": 83.14
+          },
+          {
+            "ticker": "BUDI",
+            "change_pct": 5.94,
+            "contribution_score": 66.65
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T04:45:43.430Z",
       "status": "active",
       "summary": null
     }
