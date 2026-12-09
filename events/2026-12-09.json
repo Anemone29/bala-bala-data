@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T06:45:43.405Z",
+  "generated_at": "2026-12-09T07:00:43.494Z",
   "events": [
     {
       "type": "breadth_up",
@@ -6269,48 +6269,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -88.4,
-      "label": "88% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "TRIN",
-            "change_pct": -10.91,
-            "contribution_score": -149.79
-          },
-          {
-            "ticker": "ASPI",
-            "change_pct": -12.94,
-            "contribution_score": -138.38
-          },
-          {
-            "ticker": "BTEK",
-            "change_pct": -10,
-            "contribution_score": -137.27
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-09T06:45:43.405Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "BTEK",
       "name": "PT Bumi Teknokultura Unggul Tbk",
@@ -6440,6 +6398,48 @@
       "summary": null
     },
     {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -89.2,
+      "label": "89% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
       "type": "rapid_up",
       "ticker": "BAPI",
       "name": "BAPI",
@@ -6462,23 +6462,410 @@
           {
             "ticker": "TAXI",
             "change_pct": 11.11,
-            "contribution_score": 169.04
+            "contribution_score": 169.09
+          },
+          {
+            "ticker": "BUDI",
+            "change_pct": 7.92,
+            "contribution_score": 92.2
           },
           {
             "ticker": "VINS",
-            "change_pct": 7.76,
-            "contribution_score": 108.19
-          },
-          {
-            "ticker": "PICO",
-            "change_pct": 4.29,
-            "contribution_score": 62.45
+            "change_pct": 5.17,
+            "contribution_score": 70.96
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-09T06:45:43.405Z",
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "change_pct": -7.41,
+      "move_30min": -3.85,
+      "label": "GOTO -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": 8.33,
+      "label": "PPRO +8.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 169.09
+          },
+          {
+            "ticker": "BUDI",
+            "change_pct": 7.92,
+            "contribution_score": 92.2
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 5.17,
+            "contribution_score": 70.96
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "DOOH",
+      "name": "PT Bersama Zatta Jaya Tbk",
+      "change_pct": -6.86,
+      "move_30min": -3.06,
+      "label": "DOOH -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BAUT",
+      "name": "PT Mitra Pinasthika Mustika Tbk",
+      "change_pct": -8.33,
+      "move_30min": -4.35,
+      "label": "BAUT -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BLTA",
+      "name": "PT Berlian Laju Tanker Tbk",
+      "change_pct": -3.57,
+      "move_30min": -3.57,
+      "label": "BLTA -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "VOKS",
+      "name": "VOKS",
+      "change_pct": -6.67,
+      "move_30min": -5.08,
+      "label": "VOKS -5.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BPFI",
+      "name": "BPFI",
+      "change_pct": -6.31,
+      "move_30min": -3.7,
+      "label": "BPFI -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IFSH",
+      "name": "PT Ifishdeco Tbk",
+      "change_pct": -1.91,
+      "move_30min": -4.35,
+      "label": "IFSH -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "STAR",
+      "name": "STAR",
+      "change_pct": -4.17,
+      "move_30min": -4.17,
+      "label": "STAR -4.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOTO",
+            "change_pct": -7.41,
+            "contribution_score": -139.63
+          },
+          {
+            "ticker": "ASPI",
+            "change_pct": -12.94,
+            "contribution_score": -138.47
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -137.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-09T07:00:43.494Z",
       "status": "active",
       "summary": null
     }
