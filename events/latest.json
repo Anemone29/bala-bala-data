@@ -1,4 +1,219 @@
 {
   "generated_at": "2026-12-10T09:00:55.103Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "77% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 153.21
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 7.69,
+            "contribution_score": 87.33
+          },
+          {
+            "ticker": "BIPP",
+            "change_pct": 6.82,
+            "contribution_score": 73.87
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:15:54.880Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 7.69,
+      "move_30min": 7.69,
+      "label": "PPRO +7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "VOKS",
+            "change_pct": 14.53,
+            "contribution_score": 211.99
+          },
+          {
+            "ticker": "GSMF",
+            "change_pct": 14.49,
+            "contribution_score": 196.21
+          },
+          {
+            "ticker": "HEAL",
+            "change_pct": 11.16,
+            "contribution_score": 182.14
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T09:00:55.103Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "CPRO",
+      "name": "PT Central Proteina Prima Tbk",
+      "change_pct": -3.12,
+      "move_30min": -3.13,
+      "label": "CPRO -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -167.06
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -142.71
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -10.26,
+            "contribution_score": -139.32
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T09:00:55.103Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ASPI",
+      "name": "PT Asuransi Sinar Mas",
+      "change_pct": -2.7,
+      "move_30min": -7.1,
+      "label": "ASPI -7.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -167.06
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -142.71
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -10.26,
+            "contribution_score": -139.32
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T09:00:55.103Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IDPR",
+      "name": "PT Indonesia Pondasi Raya Tbk",
+      "change_pct": -2.68,
+      "move_30min": -5.22,
+      "label": "IDPR -5.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -167.06
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -142.71
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -10.26,
+            "contribution_score": -139.32
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T09:00:55.103Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
