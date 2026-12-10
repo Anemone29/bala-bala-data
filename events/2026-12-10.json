@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T03:45:54.579Z",
+  "generated_at": "2026-12-10T04:00:54.948Z",
   "events": [
     {
       "type": "breadth_up",
@@ -4345,49 +4345,6 @@
       "summary": null
     },
     {
-      "type": "rapid_down",
-      "ticker": "VIVA",
-      "name": "PT Visi Media Asia Tbk",
-      "change_pct": -3.57,
-      "move_30min": -3.57,
-      "label": "VIVA -3.6% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ANDI",
-            "change_pct": -6.67,
-            "contribution_score": -86.08
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.72,
-            "contribution_score": -85.61
-          },
-          {
-            "ticker": "LUCY",
-            "change_pct": -6.76,
-            "contribution_score": -85.32
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-10T03:45:54.579Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_up",
       "ticker": "PPRO",
       "name": "PT Pembangunan Perumahan Properti Tbk",
@@ -4475,49 +4432,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "BSWD",
-      "name": "PT Bank Of India Indonesia Tbk",
-      "change_pct": -3.57,
-      "move_30min": -3.32,
-      "label": "BSWD -3.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ANDI",
-            "change_pct": -6.67,
-            "contribution_score": -86.08
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.72,
-            "contribution_score": -85.61
-          },
-          {
-            "ticker": "LUCY",
-            "change_pct": -6.76,
-            "contribution_score": -85.32
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-10T03:45:54.579Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "IDPR",
       "name": "PT Indonesia Pondasi Raya Tbk",
       "change_pct": -5.36,
@@ -4561,11 +4475,11 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "SOHO",
-      "name": "PT Soho Global Health Tbk",
-      "change_pct": -3.54,
-      "move_30min": -3.54,
-      "label": "SOHO -3.5% dalam 30 menit",
+      "ticker": "VIVA",
+      "name": "PT Visi Media Asia Tbk",
+      "change_pct": -3.57,
+      "move_30min": -3.57,
+      "label": "VIVA -3.6% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -4580,25 +4494,154 @@
         ],
         "tickers": [
           {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -92.91
+          },
+          {
             "ticker": "ANDI",
             "change_pct": -6.67,
             "contribution_score": -86.08
           },
           {
-            "ticker": "INPS",
-            "change_pct": -9.72,
-            "contribution_score": -85.61
-          },
-          {
             "ticker": "LUCY",
             "change_pct": -6.76,
-            "contribution_score": -85.32
+            "contribution_score": -85.65
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-10T03:45:54.579Z",
+      "detected_at": "2026-12-10T04:00:54.948Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BSWD",
+      "name": "PT Bank Of India Indonesia Tbk",
+      "change_pct": -3.83,
+      "move_30min": -3.08,
+      "label": "BSWD -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -92.91
+          },
+          {
+            "ticker": "ANDI",
+            "change_pct": -6.67,
+            "contribution_score": -86.08
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -6.76,
+            "contribution_score": -85.65
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T04:00:54.948Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SOHO",
+      "name": "PT Soho Global Health Tbk",
+      "change_pct": -3.54,
+      "move_30min": -3.1,
+      "label": "SOHO -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.69,
+            "contribution_score": -92.91
+          },
+          {
+            "ticker": "ANDI",
+            "change_pct": -6.67,
+            "contribution_score": -86.08
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -6.76,
+            "contribution_score": -85.65
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T04:00:54.948Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BLTA",
+      "name": "PT Berlian Laju Tanker Tbk",
+      "change_pct": 0,
+      "move_30min": -3.57,
+      "label": "BLTA -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "HEAL",
+            "change_pct": 14.96,
+            "contribution_score": 237.06
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 160.43
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 11.11,
+            "contribution_score": 151.88
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T04:00:54.948Z",
       "status": "active",
       "summary": null
     }
