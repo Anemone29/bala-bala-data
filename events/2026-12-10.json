@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T08:15:54.736Z",
+  "generated_at": "2026-12-10T08:30:55.073Z",
   "events": [
     {
       "type": "breadth_up",
@@ -7419,24 +7419,24 @@
         "tickers": [
           {
             "ticker": "VOKS",
-            "change_pct": 16.24,
-            "contribution_score": 236.11
+            "change_pct": 19.66,
+            "contribution_score": 288.96
           },
           {
             "ticker": "HEAL",
-            "change_pct": 12.72,
-            "contribution_score": 207.93
+            "change_pct": 11.16,
+            "contribution_score": 181.58
           },
           {
             "ticker": "TAXI",
             "change_pct": 11.11,
-            "contribution_score": 170.32
+            "contribution_score": 170.47
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-10T08:15:54.736Z",
+      "detected_at": "2026-12-10T08:30:55.073Z",
       "status": "active",
       "summary": null
     },
@@ -7445,8 +7445,8 @@
       "ticker": "DEPO",
       "name": "PT Caturkarda Depo Bangunan Tbk",
       "change_pct": -1.57,
-      "move_30min": -6,
-      "label": "DEPO -6.0% dalam 30 menit",
+      "move_30min": -3.06,
+      "label": "DEPO -3.1% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -7463,23 +7463,195 @@
           {
             "ticker": "PURA",
             "change_pct": -12,
-            "contribution_score": -165.22
+            "contribution_score": -165.3
           },
           {
             "ticker": "LUCY",
             "change_pct": -10.26,
-            "contribution_score": -137.87
+            "contribution_score": -138.82
           },
           {
-            "ticker": "PPRO",
-            "change_pct": -7.69,
-            "contribution_score": -96.2
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -88.69
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-10T08:15:54.736Z",
+      "detected_at": "2026-12-10T08:30:55.073Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "VIVA",
+      "name": "PT Visi Media Asia Tbk",
+      "change_pct": -3.57,
+      "move_30min": -3.57,
+      "label": "VIVA -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -165.3
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -10.26,
+            "contribution_score": -138.82
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -88.69
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:30:55.073Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MDLN",
+      "name": "PT Modernland Realty Tbk",
+      "change_pct": -3.03,
+      "move_30min": -3.03,
+      "label": "MDLN -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -165.3
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -10.26,
+            "contribution_score": -138.82
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -88.69
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:30:55.073Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "HOKI",
+      "name": "HOKI",
+      "change_pct": -3.12,
+      "move_30min": -3.13,
+      "label": "HOKI -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -165.3
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -10.26,
+            "contribution_score": -138.82
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -88.69
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:30:55.073Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "HERO",
+      "name": "PT DFI Retail Nusantara Tbk",
+      "change_pct": -0.63,
+      "move_30min": -3.09,
+      "label": "HERO -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -165.3
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -10.26,
+            "contribution_score": -138.82
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -88.69
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:30:55.073Z",
       "status": "active",
       "summary": null
     }
