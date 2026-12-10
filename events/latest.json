@@ -1,4 +1,219 @@
 {
   "generated_at": "2026-12-10T02:30:55.035Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "77% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 153.21
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 7.69,
+            "contribution_score": 87.33
+          },
+          {
+            "ticker": "BIPP",
+            "change_pct": 6.82,
+            "contribution_score": 73.87
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:15:54.880Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "KOTA",
+      "name": "KOTA",
+      "change_pct": -3.08,
+      "move_30min": -3.08,
+      "label": "KOTA -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -141.73
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -5.23,
+            "contribution_score": -69.63
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -4.55,
+            "contribution_score": -61.7
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:30:55.035Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "change_pct": -3.85,
+      "move_30min": -3.85,
+      "label": "GOTO -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -141.73
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -5.23,
+            "contribution_score": -69.63
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -4.55,
+            "contribution_score": -61.7
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:30:55.035Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 11.11,
+      "move_30min": 11.11,
+      "label": "TAXI +11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 157.82
+          },
+          {
+            "ticker": "ASBI",
+            "change_pct": 14.93,
+            "contribution_score": 138.25
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 9.4,
+            "contribution_score": 119.75
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:30:55.035Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WMUU",
+      "name": "Widodo Makmur Unggas Tbk.",
+      "change_pct": -4.55,
+      "move_30min": -4.55,
+      "label": "WMUU -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -141.73
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": -5.23,
+            "contribution_score": -69.63
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -4.55,
+            "contribution_score": -61.7
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:30:55.035Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
