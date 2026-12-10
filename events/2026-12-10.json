@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T07:45:55.025Z",
+  "generated_at": "2026-12-10T08:00:55.081Z",
   "events": [
     {
       "type": "breadth_up",
@@ -6950,20 +6950,20 @@
             "contribution_score": -164.69
           },
           {
-            "ticker": "PPRO",
-            "change_pct": -7.69,
-            "contribution_score": -95.01
-          },
-          {
             "ticker": "LUCY",
             "change_pct": -6.76,
-            "contribution_score": -89.79
+            "contribution_score": -89.87
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -87.98
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-10T07:45:55.025Z",
+      "detected_at": "2026-12-10T08:00:55.081Z",
       "status": "active",
       "summary": null
     },
@@ -6993,20 +6993,364 @@
             "contribution_score": -164.69
           },
           {
-            "ticker": "PPRO",
-            "change_pct": -7.69,
-            "contribution_score": -95.01
-          },
-          {
             "ticker": "LUCY",
             "change_pct": -6.76,
-            "contribution_score": -89.79
+            "contribution_score": -89.87
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -87.98
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-10T07:45:55.025Z",
+      "detected_at": "2026-12-10T08:00:55.081Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "change_pct": -3.85,
+      "move_30min": -3.85,
+      "label": "GOTO -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -164.69
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -6.76,
+            "contribution_score": -89.87
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -87.98
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:00:55.081Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BABP",
+      "name": "PT Bank MNC Internasional Tbk",
+      "change_pct": -4.76,
+      "move_30min": -4.76,
+      "label": "BABP -4.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -164.69
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -6.76,
+            "contribution_score": -89.87
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -87.98
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:00:55.081Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": 8.33,
+      "label": "PPRO +8.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "VOKS",
+            "change_pct": 15.38,
+            "contribution_score": 222.61
+          },
+          {
+            "ticker": "HEAL",
+            "change_pct": 11.61,
+            "contribution_score": 188.51
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.67
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:00:55.081Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ATIC",
+      "name": "ATIC",
+      "change_pct": 0.54,
+      "move_30min": -3.14,
+      "label": "ATIC -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "VOKS",
+            "change_pct": 15.38,
+            "contribution_score": 222.61
+          },
+          {
+            "ticker": "HEAL",
+            "change_pct": 11.61,
+            "contribution_score": 188.51
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.67
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:00:55.081Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IDPR",
+      "name": "PT Indonesia Pondasi Raya Tbk",
+      "change_pct": -3.51,
+      "move_30min": -4.35,
+      "label": "IDPR -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -164.69
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -6.76,
+            "contribution_score": -89.87
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -87.98
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:00:55.081Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BBLD",
+      "name": "BBLD",
+      "change_pct": -0.89,
+      "move_30min": -3.48,
+      "label": "BBLD -3.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -164.69
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -6.76,
+            "contribution_score": -89.87
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -87.98
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:00:55.081Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OMRE",
+      "name": "PT Indonesia Prima Property Tbk",
+      "change_pct": -6.45,
+      "move_30min": -5.95,
+      "label": "OMRE -5.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -164.69
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -6.76,
+            "contribution_score": -89.87
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -87.98
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:00:55.081Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MASB",
+      "name": "PT Bank Multiarta Sentosa Tbk",
+      "change_pct": -2.26,
+      "move_30min": -4.42,
+      "label": "MASB -4.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -164.69
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -6.76,
+            "contribution_score": -89.87
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.72,
+            "contribution_score": -87.98
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T08:00:55.081Z",
       "status": "active",
       "summary": null
     }
