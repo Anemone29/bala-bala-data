@@ -1,4 +1,219 @@
 {
   "generated_at": "2026-12-10T02:45:55.176Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "77% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 153.21
+          },
+          {
+            "ticker": "VOKS",
+            "change_pct": 7.69,
+            "contribution_score": 87.33
+          },
+          {
+            "ticker": "BIPP",
+            "change_pct": 6.82,
+            "contribution_score": 73.87
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:15:54.880Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "KOTA",
+      "name": "KOTA",
+      "change_pct": -3.08,
+      "move_30min": -4.55,
+      "label": "KOTA -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "WMUU",
+            "change_pct": -12.77,
+            "contribution_score": -179.52
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -144.79
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -128.39
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:45:55.176Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "change_pct": -3.85,
+      "move_30min": -3.85,
+      "label": "GOTO -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "WMUU",
+            "change_pct": -12.77,
+            "contribution_score": -179.52
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -144.79
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -128.39
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:45:55.176Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WMUU",
+      "name": "Widodo Makmur Unggas Tbk.",
+      "change_pct": -12.77,
+      "move_30min": -6.82,
+      "label": "WMUU -6.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "WMUU",
+            "change_pct": -12.77,
+            "contribution_score": -179.52
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -144.79
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -128.39
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:45:55.176Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PURA",
+      "name": "PT Surya Pertiwi Tbk",
+      "change_pct": -12,
+      "move_30min": -4.35,
+      "label": "PURA -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "WMUU",
+            "change_pct": -12.77,
+            "contribution_score": -179.52
+          },
+          {
+            "ticker": "PURA",
+            "change_pct": -12,
+            "contribution_score": -144.79
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": -10,
+            "contribution_score": -128.39
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-10T02:45:55.176Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
