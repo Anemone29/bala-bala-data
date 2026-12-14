@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T06:45:16.533Z",
+  "generated_at": "2026-12-14T07:00:16.599Z",
   "events": [
     {
       "type": "breadth_up",
@@ -6185,49 +6185,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "IFSH",
-      "name": "PT Ifishdeco Tbk",
-      "change_pct": 2.55,
-      "move_30min": -3.66,
-      "label": "IFSH -3.7% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "BAJA",
-            "change_pct": 20.61,
-            "contribution_score": 330.56
-          },
-          {
-            "ticker": "SNLK",
-            "change_pct": 19.85,
-            "contribution_score": 298.01
-          },
-          {
-            "ticker": "DOID",
-            "change_pct": 8.77,
-            "contribution_score": 148.2
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-14T06:45:16.533Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "SNLK",
       "name": "Sunter Lakeside Hotel Tbk.",
       "change_pct": 19.85,
@@ -6260,49 +6217,6 @@
             "ticker": "DOID",
             "change_pct": 8.77,
             "contribution_score": 148.2
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-14T06:45:16.533Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "CPRO",
-      "name": "PT Central Proteina Prima Tbk",
-      "change_pct": -6.25,
-      "move_30min": -6.25,
-      "label": "CPRO -6.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LAPD",
-            "change_pct": -10,
-            "contribution_score": -102.22
-          },
-          {
-            "ticker": "PPRO",
-            "change_pct": -7.14,
-            "contribution_score": -94.45
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.83,
-            "contribution_score": -92.28
           }
         ],
         "foreign_flow": null,
@@ -6400,6 +6314,92 @@
     },
     {
       "type": "rapid_down",
+      "ticker": "IFSH",
+      "name": "PT Ifishdeco Tbk",
+      "change_pct": 2.55,
+      "move_30min": -4.97,
+      "label": "IFSH -5.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.83
+          },
+          {
+            "ticker": "LAPD",
+            "change_pct": -10,
+            "contribution_score": -102.22
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -94.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T07:00:16.599Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "CPRO",
+      "name": "PT Central Proteina Prima Tbk",
+      "change_pct": -6.25,
+      "move_30min": -3.23,
+      "label": "CPRO -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.83
+          },
+          {
+            "ticker": "LAPD",
+            "change_pct": -10,
+            "contribution_score": -102.22
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -94.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T07:00:16.599Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
       "ticker": "RODA",
       "name": "PT Pikko Land Development Tbk",
       "change_pct": -3.7,
@@ -6419,6 +6419,11 @@
         ],
         "tickers": [
           {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.83
+          },
+          {
             "ticker": "LAPD",
             "change_pct": -10,
             "contribution_score": -102.22
@@ -6426,18 +6431,13 @@
           {
             "ticker": "PPRO",
             "change_pct": -7.14,
-            "contribution_score": -94.45
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.83,
-            "contribution_score": -92.28
+            "contribution_score": -94.86
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-14T06:45:16.533Z",
+      "detected_at": "2026-12-14T07:00:16.599Z",
       "status": "active",
       "summary": null
     },
@@ -6462,6 +6462,11 @@
         ],
         "tickers": [
           {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.83
+          },
+          {
             "ticker": "LAPD",
             "change_pct": -10,
             "contribution_score": -102.22
@@ -6469,18 +6474,142 @@
           {
             "ticker": "PPRO",
             "change_pct": -7.14,
-            "contribution_score": -94.45
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.83,
-            "contribution_score": -92.28
+            "contribution_score": -94.86
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-14T06:45:16.533Z",
+      "detected_at": "2026-12-14T07:00:16.599Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "KIOS",
+      "name": "PT Kioson Komersial Indonesia Tbk",
+      "change_pct": -3.33,
+      "move_30min": -3.33,
+      "label": "KIOS -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.83
+          },
+          {
+            "ticker": "LAPD",
+            "change_pct": -10,
+            "contribution_score": -102.22
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -94.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T07:00:16.599Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WEGE",
+      "name": "WEGE",
+      "change_pct": -3.45,
+      "move_30min": -3.45,
+      "label": "WEGE -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.83
+          },
+          {
+            "ticker": "LAPD",
+            "change_pct": -10,
+            "contribution_score": -102.22
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -94.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T07:00:16.599Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "YPAS",
+      "name": "PT Yanaprima Hastapersada Tbk",
+      "change_pct": -3.76,
+      "move_30min": -3.03,
+      "label": "YPAS -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.83
+          },
+          {
+            "ticker": "LAPD",
+            "change_pct": -10,
+            "contribution_score": -102.22
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -94.86
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T07:00:16.599Z",
       "status": "active",
       "summary": null
     }
