@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-14T04:30:16.901Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T02:00:17.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "SNLK",
+      "name": "Sunter Lakeside Hotel Tbk.",
+      "change_pct": 34.35,
+      "move_30min": 29.1,
+      "label": "SNLK +29.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "SNLK",
+            "change_pct": 32.06,
+            "contribution_score": 471.96
+          },
+          {
+            "ticker": "BAJA",
+            "change_pct": 19.39,
+            "contribution_score": 307.8
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 8.77,
+            "contribution_score": 147.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T04:30:16.901Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ECII",
+      "name": "PT Electronic City Indonesia Tbk",
+      "change_pct": -1.72,
+      "move_30min": -3.39,
+      "label": "ECII -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.52
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.46
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -5.22,
+            "contribution_score": -91.89
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T04:30:16.901Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PRIM",
+      "name": "PRIM",
+      "change_pct": -6.78,
+      "move_30min": -3.48,
+      "label": "PRIM -3.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.52
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.46
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -5.22,
+            "contribution_score": -91.89
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T04:30:16.901Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ARII",
+      "name": "PT Atlas Resources Tbk",
+      "change_pct": -3.42,
+      "move_30min": -3.36,
+      "label": "ARII -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.52
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.46
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -5.22,
+            "contribution_score": -91.89
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T04:30:16.901Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
