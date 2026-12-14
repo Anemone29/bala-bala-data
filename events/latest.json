@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-14T04:15:16.894Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T02:00:17.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 11.11,
+      "move_30min": 11.11,
+      "label": "BTEK +11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "SNLK",
+            "change_pct": 34.35,
+            "contribution_score": 479.15
+          },
+          {
+            "ticker": "BAJA",
+            "change_pct": 20,
+            "contribution_score": 317.54
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.94,
+            "contribution_score": 168.23
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T04:15:16.894Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BEST",
+      "name": "PT Bekasi Fajar Industrial Estate Tbk",
+      "change_pct": -4.95,
+      "move_30min": -3.03,
+      "label": "BEST -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -150.26
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -7.14,
+            "contribution_score": -93.12
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.83,
+            "contribution_score": -91.78
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T04:15:16.894Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MDLN",
+      "name": "PT Modernland Realty Tbk",
+      "change_pct": 0,
+      "move_30min": -3.13,
+      "label": "MDLN -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "SNLK",
+            "change_pct": 34.35,
+            "contribution_score": 479.15
+          },
+          {
+            "ticker": "BAJA",
+            "change_pct": 20,
+            "contribution_score": 317.54
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.94,
+            "contribution_score": 168.23
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T04:15:16.894Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BRPT",
+      "name": "PT Barito Pacific Tbk",
+      "change_pct": 6.61,
+      "move_30min": 10.26,
+      "label": "BRPT +10.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "SNLK",
+            "change_pct": 34.35,
+            "contribution_score": 479.15
+          },
+          {
+            "ticker": "BAJA",
+            "change_pct": 20,
+            "contribution_score": 317.54
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.94,
+            "contribution_score": 168.23
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-14T04:15:16.894Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
