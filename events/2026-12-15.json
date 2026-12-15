@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T07:15:43.232Z",
+  "generated_at": "2026-12-15T07:30:43.220Z",
   "events": [
     {
       "type": "breadth_up",
@@ -9967,48 +9967,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -88.8,
-      "label": "88% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "KOTA",
-            "change_pct": -6.78,
-            "contribution_score": -114.11
-          },
-          {
-            "ticker": "KKES",
-            "change_pct": -8.89,
-            "contribution_score": -113.71
-          },
-          {
-            "ticker": "BRPT",
-            "change_pct": -6.35,
-            "contribution_score": -106.62
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T07:15:43.232Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "BLTA",
       "name": "PT Berlian Laju Tanker Tbk",
@@ -10138,49 +10096,6 @@
       "summary": null
     },
     {
-      "type": "rapid_up",
-      "ticker": "FILM",
-      "name": "PT.MD Entertainment Tbk",
-      "change_pct": 14.74,
-      "move_30min": 17.2,
-      "label": "FILM +17.2% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "TFAS",
-            "change_pct": 20.49,
-            "contribution_score": 325.67
-          },
-          {
-            "ticker": "FILM",
-            "change_pct": 14.74,
-            "contribution_score": 221.85
-          },
-          {
-            "ticker": "SAFE",
-            "change_pct": 13.35,
-            "contribution_score": 173.39
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T07:15:43.232Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "VIVA",
       "name": "PT Visi Media Asia Tbk",
@@ -10230,49 +10145,6 @@
       "change_pct": -5.26,
       "move_30min": -5.26,
       "label": "BCAP -5.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "KOTA",
-            "change_pct": -6.78,
-            "contribution_score": -114.11
-          },
-          {
-            "ticker": "KKES",
-            "change_pct": -8.89,
-            "contribution_score": -113.71
-          },
-          {
-            "ticker": "BRPT",
-            "change_pct": -6.35,
-            "contribution_score": -106.62
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T07:15:43.232Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "RAAM",
-      "name": "Tripar Multivision Plus Tbk.",
-      "change_pct": -6.03,
-      "move_30min": -6.03,
-      "label": "RAAM -6.0% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -10397,49 +10269,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "RIGS",
-      "name": "PT Rig Tenders Indonesia Tbk",
-      "change_pct": -6.96,
-      "move_30min": -4.46,
-      "label": "RIGS -4.5% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "KOTA",
-            "change_pct": -6.78,
-            "contribution_score": -114.11
-          },
-          {
-            "ticker": "KKES",
-            "change_pct": -8.89,
-            "contribution_score": -113.71
-          },
-          {
-            "ticker": "BRPT",
-            "change_pct": -6.35,
-            "contribution_score": -106.62
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T07:15:43.232Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "RICY",
       "name": "RICY",
       "change_pct": -3.57,
@@ -10478,6 +10307,306 @@
         "macro_active": null
       },
       "detected_at": "2026-12-15T07:15:43.232Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -90.3,
+      "label": "90% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KOTA",
+            "change_pct": -6.78,
+            "contribution_score": -114.18
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106.66
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -7.58,
+            "contribution_score": -103.37
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T07:30:43.220Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "FILM",
+      "name": "PT.MD Entertainment Tbk",
+      "change_pct": 16.84,
+      "move_30min": 13.85,
+      "label": "FILM +13.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.84,
+            "contribution_score": 268.13
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 18.64,
+            "contribution_score": 247.87
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": 15.57,
+            "contribution_score": 245.04
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T07:30:43.220Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "RAAM",
+      "name": "Tripar Multivision Plus Tbk.",
+      "change_pct": -6.9,
+      "move_30min": -6.09,
+      "label": "RAAM -6.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KOTA",
+            "change_pct": -6.78,
+            "contribution_score": -114.18
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106.66
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -7.58,
+            "contribution_score": -103.37
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T07:30:43.220Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "RIGS",
+      "name": "PT Rig Tenders Indonesia Tbk",
+      "change_pct": -6.96,
+      "move_30min": -4.46,
+      "label": "RIGS -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KOTA",
+            "change_pct": -6.78,
+            "contribution_score": -114.18
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106.66
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -7.58,
+            "contribution_score": -103.37
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T07:30:43.220Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TFAS",
+      "name": "PT Telefast Indonesia Tbk",
+      "change_pct": 15.57,
+      "move_30min": -4.08,
+      "label": "TFAS -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.84,
+            "contribution_score": 268.13
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 18.64,
+            "contribution_score": 247.87
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": 15.57,
+            "contribution_score": 245.04
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T07:30:43.220Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": -3.45,
+      "move_30min": -3.45,
+      "label": "ANDI -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KOTA",
+            "change_pct": -6.78,
+            "contribution_score": -114.18
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106.66
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -7.58,
+            "contribution_score": -103.37
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T07:30:43.220Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WEGE",
+      "name": "WEGE",
+      "change_pct": -3.57,
+      "move_30min": -3.57,
+      "label": "WEGE -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KOTA",
+            "change_pct": -6.78,
+            "contribution_score": -114.18
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106.66
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -7.58,
+            "contribution_score": -103.37
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T07:30:43.220Z",
       "status": "active",
       "summary": null
     }
