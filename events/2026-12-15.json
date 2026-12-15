@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T08:30:43.428Z",
+  "generated_at": "2026-12-15T08:45:43.351Z",
   "events": [
     {
       "type": "breadth_up",
@@ -10783,48 +10783,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -89.1,
-      "label": "89% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LUCY",
-            "change_pct": -9.09,
-            "contribution_score": -125.21
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.95,
-            "contribution_score": -122.43
-          },
-          {
-            "ticker": "KKES",
-            "change_pct": -8.89,
-            "contribution_score": -114.05
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T08:30:43.428Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "BBKP",
       "name": "PT Bank KB Indonesia Tbk",
@@ -10917,49 +10875,6 @@
       "change_pct": -3.57,
       "move_30min": -3.57,
       "label": "BLTA -3.6% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LUCY",
-            "change_pct": -9.09,
-            "contribution_score": -125.21
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.95,
-            "contribution_score": -122.43
-          },
-          {
-            "ticker": "KKES",
-            "change_pct": -8.89,
-            "contribution_score": -114.05
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T08:30:43.428Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "BCAP",
-      "name": "PT MNC Kapital Indonesia Tbk",
-      "change_pct": -5.26,
-      "move_30min": -5.26,
-      "label": "BCAP -5.3% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -11294,6 +11209,91 @@
         "macro_active": null
       },
       "detected_at": "2026-12-15T08:30:43.428Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -89.1,
+      "label": "89% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.95,
+            "contribution_score": -122.43
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -6.78,
+            "contribution_score": -115.42
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": -6.15,
+            "contribution_score": -107.18
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T08:45:43.351Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BCAP",
+      "name": "PT MNC Kapital Indonesia Tbk",
+      "change_pct": -5.26,
+      "move_30min": -5.26,
+      "label": "BCAP -5.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "INPS",
+            "change_pct": -9.95,
+            "contribution_score": -122.43
+          },
+          {
+            "ticker": "KOTA",
+            "change_pct": -6.78,
+            "contribution_score": -115.42
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": -6.15,
+            "contribution_score": -107.18
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T08:45:43.351Z",
       "status": "active",
       "summary": null
     }
