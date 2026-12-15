@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T04:45:16.914Z",
+  "generated_at": "2026-12-15T05:00:43.128Z",
   "events": [
     {
       "type": "breadth_up",
@@ -8764,48 +8764,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -94.5,
-      "label": "90% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "BTEK",
-            "change_pct": -10,
-            "contribution_score": -140.81
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.95,
-            "contribution_score": -94.02
-          },
-          {
-            "ticker": "BRPT",
-            "change_pct": -5.56,
-            "contribution_score": -92.62
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T04:45:16.914Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "BOLT",
       "name": "BOLT",
@@ -9065,92 +9023,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "GWSA",
-      "name": "GWSA",
-      "change_pct": 0.83,
-      "move_30min": -3.2,
-      "label": "GWSA -3.2% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "TFAS",
-            "change_pct": 20.49,
-            "contribution_score": 322.96
-          },
-          {
-            "ticker": "IPTV",
-            "change_pct": 6.25,
-            "contribution_score": 76.1
-          },
-          {
-            "ticker": "PTRO",
-            "change_pct": 4.83,
-            "contribution_score": 72.95
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T04:45:16.914Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "ITIC",
-      "name": "PT Indonesian Tobacco Tbk",
-      "change_pct": -6.25,
-      "move_30min": -3.85,
-      "label": "ITIC -3.8% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "BTEK",
-            "change_pct": -10,
-            "contribution_score": -140.81
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.95,
-            "contribution_score": -94.02
-          },
-          {
-            "ticker": "BRPT",
-            "change_pct": -5.56,
-            "contribution_score": -92.62
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T04:45:16.914Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "BPFI",
       "name": "BPFI",
       "change_pct": -5.66,
@@ -9189,6 +9061,263 @@
         "macro_active": null
       },
       "detected_at": "2026-12-15T04:45:16.914Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -94.5,
+      "label": "89% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -173.72
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": -6.15,
+            "contribution_score": -105.23
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T05:00:43.128Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GWSA",
+      "name": "GWSA",
+      "change_pct": 0.83,
+      "move_30min": -4.8,
+      "label": "GWSA -4.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -173.72
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": -6.15,
+            "contribution_score": -105.23
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T05:00:43.128Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ITIC",
+      "name": "PT Indonesian Tobacco Tbk",
+      "change_pct": -6.25,
+      "move_30min": -3.85,
+      "label": "ITIC -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -173.72
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": -6.15,
+            "contribution_score": -105.23
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T05:00:43.128Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": -11.11,
+      "move_30min": -11.11,
+      "label": "TAXI -11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -173.72
+          },
+          {
+            "ticker": "BRPT",
+            "change_pct": -6.35,
+            "contribution_score": -106
+          },
+          {
+            "ticker": "DEWA",
+            "change_pct": -6.15,
+            "contribution_score": -105.23
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T05:00:43.128Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "SAFE",
+      "name": "SAFE",
+      "change_pct": 19.7,
+      "move_30min": 28.41,
+      "label": "SAFE +28.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TFAS",
+            "change_pct": 21.31,
+            "contribution_score": 336.8
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 19.7,
+            "contribution_score": 239.32
+          },
+          {
+            "ticker": "LION",
+            "change_pct": 10.85,
+            "contribution_score": 106.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T05:00:43.128Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "LION",
+      "name": "PT Lion Metal Works Tbk",
+      "change_pct": 10.85,
+      "move_30min": 14.4,
+      "label": "LION +14.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TFAS",
+            "change_pct": 21.31,
+            "contribution_score": 336.8
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 19.7,
+            "contribution_score": 239.32
+          },
+          {
+            "ticker": "LION",
+            "change_pct": 10.85,
+            "contribution_score": 106.26
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T05:00:43.128Z",
       "status": "active",
       "summary": null
     }
