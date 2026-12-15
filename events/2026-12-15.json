@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:30:43.255Z",
+  "generated_at": "2026-12-15T06:45:43.088Z",
   "events": [
     {
       "type": "breadth_up",
@@ -9322,48 +9322,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -88.3,
-      "label": "88% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "KOTA",
-            "change_pct": -6.78,
-            "contribution_score": -113.79
-          },
-          {
-            "ticker": "LUCY",
-            "change_pct": -7.58,
-            "contribution_score": -101.83
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.95,
-            "contribution_score": -96.67
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T06:30:43.255Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_up",
       "ticker": "BTEK",
       "name": "PT Bumi Teknokultura Unggul Tbk",
@@ -9580,49 +9538,6 @@
     },
     {
       "type": "rapid_up",
-      "ticker": "VINS",
-      "name": "VINS",
-      "change_pct": 1.77,
-      "move_30min": 7.48,
-      "label": "VINS +7.5% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "TFAS",
-            "change_pct": 20.49,
-            "contribution_score": 323.29
-          },
-          {
-            "ticker": "SAFE",
-            "change_pct": 25,
-            "contribution_score": 317.1
-          },
-          {
-            "ticker": "IPTV",
-            "change_pct": 6.25,
-            "contribution_score": 76.21
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-15T06:30:43.255Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_up",
       "ticker": "IDPR",
       "name": "PT Indonesia Pondasi Raya Tbk",
       "change_pct": 8.41,
@@ -9661,6 +9576,306 @@
         "macro_active": null
       },
       "detected_at": "2026-12-15T06:30:43.255Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -88.8,
+      "label": "89% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -7.58,
+            "contribution_score": -102.11
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.95,
+            "contribution_score": -96.67
+          },
+          {
+            "ticker": "BSML",
+            "change_pct": -6.86,
+            "contribution_score": -89.28
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T06:45:43.088Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "VINS",
+      "name": "VINS",
+      "change_pct": 1.77,
+      "move_30min": 7.48,
+      "label": "VINS +7.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TFAS",
+            "change_pct": 19.67,
+            "contribution_score": 309.86
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 12.29,
+            "contribution_score": 155.78
+          },
+          {
+            "ticker": "HERO",
+            "change_pct": 7.1,
+            "contribution_score": 80.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T06:45:43.088Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 0,
+      "move_30min": 12.5,
+      "label": "TAXI +12.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TFAS",
+            "change_pct": 19.67,
+            "contribution_score": 309.86
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 12.29,
+            "contribution_score": 155.78
+          },
+          {
+            "ticker": "HERO",
+            "change_pct": 7.1,
+            "contribution_score": 80.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T06:45:43.088Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SAFE",
+      "name": "SAFE",
+      "change_pct": 12.29,
+      "move_30min": -6.19,
+      "label": "SAFE -6.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TFAS",
+            "change_pct": 19.67,
+            "contribution_score": 309.86
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 12.29,
+            "contribution_score": 155.78
+          },
+          {
+            "ticker": "HERO",
+            "change_pct": 7.1,
+            "contribution_score": 80.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T06:45:43.088Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IPTV",
+      "name": "PT MNC Vision Networks Tbk",
+      "change_pct": 0,
+      "move_30min": -5.88,
+      "label": "IPTV -5.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TFAS",
+            "change_pct": 19.67,
+            "contribution_score": 309.86
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 12.29,
+            "contribution_score": 155.78
+          },
+          {
+            "ticker": "HERO",
+            "change_pct": 7.1,
+            "contribution_score": 80.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T06:45:43.088Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "LION",
+      "name": "PT Lion Metal Works Tbk",
+      "change_pct": 5.43,
+      "move_30min": -4.9,
+      "label": "LION -4.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TFAS",
+            "change_pct": 19.67,
+            "contribution_score": 309.86
+          },
+          {
+            "ticker": "SAFE",
+            "change_pct": 12.29,
+            "contribution_score": 155.78
+          },
+          {
+            "ticker": "HERO",
+            "change_pct": 7.1,
+            "contribution_score": 80.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T06:45:43.088Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "YPAS",
+      "name": "PT Yanaprima Hastapersada Tbk",
+      "change_pct": -3.23,
+      "move_30min": -6.25,
+      "label": "YPAS -6.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -7.58,
+            "contribution_score": -102.11
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.95,
+            "contribution_score": -96.67
+          },
+          {
+            "ticker": "BSML",
+            "change_pct": -6.86,
+            "contribution_score": -89.28
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-15T06:45:43.088Z",
       "status": "active",
       "summary": null
     }
