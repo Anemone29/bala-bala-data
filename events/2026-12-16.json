@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T04:15:43.009Z",
+  "generated_at": "2026-12-16T04:30:43.022Z",
   "events": [
     {
       "type": "breadth_up",
@@ -4937,97 +4937,12 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -77.3,
-      "label": "74% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASMI",
-            "change_pct": -10,
-            "contribution_score": -135.21
-          },
-          {
-            "ticker": "SNLK",
-            "change_pct": -12.82,
-            "contribution_score": -131.76
-          },
-          {
-            "ticker": "AHAP",
-            "change_pct": -10,
-            "contribution_score": -128.51
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T04:15:43.009Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "NETV",
       "name": "PT MDTV Media Technologies Tbk",
       "change_pct": 11.11,
       "move_30min": -3.23,
       "label": "NETV -3.2% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "FILM",
-            "change_pct": 21.74,
-            "contribution_score": 363.17
-          },
-          {
-            "ticker": "NETV",
-            "change_pct": 11.11,
-            "contribution_score": 171.38
-          },
-          {
-            "ticker": "BTEK",
-            "change_pct": 11.11,
-            "contribution_score": 161.25
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T04:15:43.009Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "BSML",
-      "name": "PT Bank Sahabat Sampoerna",
-      "change_pct": 0,
-      "move_30min": -5.78,
-      "label": "BSML -5.8% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -5108,49 +5023,6 @@
       "summary": null
     },
     {
-      "type": "rapid_up",
-      "ticker": "ACST",
-      "name": "PT Acset Indonusa Tbk",
-      "change_pct": 8.7,
-      "move_30min": 8.7,
-      "label": "ACST +8.7% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "FILM",
-            "change_pct": 21.74,
-            "contribution_score": 363.17
-          },
-          {
-            "ticker": "NETV",
-            "change_pct": 11.11,
-            "contribution_score": 171.38
-          },
-          {
-            "ticker": "BTEK",
-            "change_pct": 11.11,
-            "contribution_score": 161.25
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T04:15:43.009Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "BCAP",
       "name": "PT MNC Kapital Indonesia Tbk",
@@ -5184,92 +5056,6 @@
             "ticker": "AHAP",
             "change_pct": -10,
             "contribution_score": -128.51
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T04:15:43.009Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "NICE",
-      "name": "NICE",
-      "change_pct": -5.08,
-      "move_30min": -5.56,
-      "label": "NICE -5.6% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASMI",
-            "change_pct": -10,
-            "contribution_score": -135.21
-          },
-          {
-            "ticker": "SNLK",
-            "change_pct": -12.82,
-            "contribution_score": -131.76
-          },
-          {
-            "ticker": "AHAP",
-            "change_pct": -10,
-            "contribution_score": -128.51
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T04:15:43.009Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_up",
-      "ticker": "MERK",
-      "name": "PT Merck Tbk",
-      "change_pct": 11.59,
-      "move_30min": 11.59,
-      "label": "MERK +11.6% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "FILM",
-            "change_pct": 21.74,
-            "contribution_score": 363.17
-          },
-          {
-            "ticker": "NETV",
-            "change_pct": 11.11,
-            "contribution_score": 171.38
-          },
-          {
-            "ticker": "BTEK",
-            "change_pct": 11.11,
-            "contribution_score": 161.25
           }
         ],
         "foreign_flow": null,
@@ -5366,12 +5152,11 @@
       "summary": null
     },
     {
-      "type": "rapid_down",
-      "ticker": "AMFG",
-      "name": "AMFG",
-      "change_pct": -4.94,
-      "move_30min": -4.94,
-      "label": "AMFG -4.9% dalam 30 menit",
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -77.3,
+      "label": "71% saham melemah",
       "drivers": {
         "sectors": [
           {
@@ -5386,25 +5171,240 @@
         ],
         "tickers": [
           {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -172.36
+          },
+          {
             "ticker": "ASMI",
             "change_pct": -10,
-            "contribution_score": -135.21
+            "contribution_score": -135.22
           },
           {
             "ticker": "SNLK",
             "change_pct": -12.82,
-            "contribution_score": -131.76
-          },
-          {
-            "ticker": "AHAP",
-            "change_pct": -10,
-            "contribution_score": -128.51
+            "contribution_score": -132.07
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-16T04:15:43.009Z",
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BSML",
+      "name": "PT Bank Sahabat Sampoerna",
+      "change_pct": 1.84,
+      "move_30min": -9.29,
+      "label": "BSML -9.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20,
+            "contribution_score": 333.32
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 171.42
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 161.29
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "ACST",
+      "name": "PT Acset Indonusa Tbk",
+      "change_pct": 8.7,
+      "move_30min": 8.7,
+      "label": "ACST +8.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20,
+            "contribution_score": 333.32
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 171.42
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 161.29
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NICE",
+      "name": "NICE",
+      "change_pct": -6.86,
+      "move_30min": -4.04,
+      "label": "NICE -4.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -172.36
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.22
+          },
+          {
+            "ticker": "SNLK",
+            "change_pct": -12.82,
+            "contribution_score": -132.07
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "MERK",
+      "name": "PT Merck Tbk",
+      "change_pct": 11.59,
+      "move_30min": 7.83,
+      "label": "MERK +7.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20,
+            "contribution_score": 333.32
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 171.42
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 161.29
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "AMFG",
+      "name": "AMFG",
+      "change_pct": -4.94,
+      "move_30min": -4.63,
+      "label": "AMFG -4.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -172.36
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.22
+          },
+          {
+            "ticker": "SNLK",
+            "change_pct": -12.82,
+            "contribution_score": -132.07
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
       "status": "active",
       "summary": null
     },
@@ -5430,24 +5430,24 @@
         "tickers": [
           {
             "ticker": "FILM",
-            "change_pct": 21.74,
-            "contribution_score": 363.17
+            "change_pct": 20,
+            "contribution_score": 333.32
           },
           {
             "ticker": "NETV",
             "change_pct": 11.11,
-            "contribution_score": 171.38
+            "contribution_score": 171.42
           },
           {
             "ticker": "BTEK",
             "change_pct": 11.11,
-            "contribution_score": 161.25
+            "contribution_score": 161.29
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-16T04:15:43.009Z",
+      "detected_at": "2026-12-16T04:30:43.022Z",
       "status": "active",
       "summary": null
     },
@@ -5472,25 +5472,197 @@
         ],
         "tickers": [
           {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -172.36
+          },
+          {
             "ticker": "ASMI",
             "change_pct": -10,
-            "contribution_score": -135.21
+            "contribution_score": -135.22
           },
           {
             "ticker": "SNLK",
             "change_pct": -12.82,
-            "contribution_score": -131.76
-          },
-          {
-            "ticker": "AHAP",
-            "change_pct": -10,
-            "contribution_score": -128.51
+            "contribution_score": -132.07
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-16T04:15:43.009Z",
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "CPRO",
+      "name": "PT Central Proteina Prima Tbk",
+      "change_pct": 0,
+      "move_30min": -3.23,
+      "label": "CPRO -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20,
+            "contribution_score": 333.32
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 171.42
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 161.29
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OBMD",
+      "name": "OBM Drilchem Tbk.",
+      "change_pct": 3.29,
+      "move_30min": -3.68,
+      "label": "OBMD -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20,
+            "contribution_score": 333.32
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 171.42
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 161.29
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": -3.45,
+      "move_30min": -3.45,
+      "label": "ANDI -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -172.36
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.22
+          },
+          {
+            "ticker": "SNLK",
+            "change_pct": -12.82,
+            "contribution_score": -132.07
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MDLN",
+      "name": "PT Modernland Realty Tbk",
+      "change_pct": -6.25,
+      "move_30min": -3.23,
+      "label": "MDLN -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -172.36
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.22
+          },
+          {
+            "ticker": "SNLK",
+            "change_pct": -12.82,
+            "contribution_score": -132.07
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:30:43.022Z",
       "status": "active",
       "summary": null
     }
