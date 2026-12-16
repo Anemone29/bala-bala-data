@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T07:30:43.561Z",
+  "generated_at": "2026-12-16T07:45:43.292Z",
   "events": [
     {
       "type": "breadth_up",
@@ -7258,48 +7258,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -77.8,
-      "label": "76% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "COCO",
-            "change_pct": -11.43,
-            "contribution_score": -173.83
-          },
-          {
-            "ticker": "HRME",
-            "change_pct": -12,
-            "contribution_score": -165.84
-          },
-          {
-            "ticker": "MLPL",
-            "change_pct": -11.32,
-            "contribution_score": -152.76
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T07:30:43.561Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "DNAR",
       "name": "PT Bank Oke Indonesia Tbk",
@@ -7473,97 +7431,11 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "MLPL",
-      "name": "MLPL",
-      "change_pct": -11.32,
-      "move_30min": -4.08,
-      "label": "MLPL -4.1% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "COCO",
-            "change_pct": -11.43,
-            "contribution_score": -173.83
-          },
-          {
-            "ticker": "HRME",
-            "change_pct": -12,
-            "contribution_score": -165.84
-          },
-          {
-            "ticker": "MLPL",
-            "change_pct": -11.32,
-            "contribution_score": -152.76
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T07:30:43.561Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "RAAM",
       "name": "Tripar Multivision Plus Tbk.",
       "change_pct": -2.75,
       "move_30min": -3.64,
       "label": "RAAM -3.6% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "COCO",
-            "change_pct": -11.43,
-            "contribution_score": -173.83
-          },
-          {
-            "ticker": "HRME",
-            "change_pct": -12,
-            "contribution_score": -165.84
-          },
-          {
-            "ticker": "MLPL",
-            "change_pct": -11.32,
-            "contribution_score": -152.76
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T07:30:43.561Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "BNBA",
-      "name": "PT Bank Bumi Arta Tbk",
-      "change_pct": -2.26,
-      "move_30min": -3.7,
-      "label": "BNBA -3.7% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -7683,6 +7555,478 @@
         "macro_active": null
       },
       "detected_at": "2026-12-16T07:30:43.561Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -78.7,
+      "label": "79% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -173.99
+          },
+          {
+            "ticker": "MLPL",
+            "change_pct": -11.32,
+            "contribution_score": -153.5
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.84
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MLPL",
+      "name": "MLPL",
+      "change_pct": -11.32,
+      "move_30min": -4.08,
+      "label": "MLPL -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -173.99
+          },
+          {
+            "ticker": "MLPL",
+            "change_pct": -11.32,
+            "contribution_score": -153.5
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.84
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BNBA",
+      "name": "PT Bank Bumi Arta Tbk",
+      "change_pct": -2.26,
+      "move_30min": -3.7,
+      "label": "BNBA -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -173.99
+          },
+          {
+            "ticker": "MLPL",
+            "change_pct": -11.32,
+            "contribution_score": -153.5
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.84
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": -7.69,
+      "label": "PPRO -7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20.87,
+            "contribution_score": 351.62
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 172.44
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 164.33
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "CPRO",
+      "name": "PT Central Proteina Prima Tbk",
+      "change_pct": 0,
+      "move_30min": -3.23,
+      "label": "CPRO -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20.87,
+            "contribution_score": 351.62
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 172.44
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 164.33
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "HOKI",
+      "name": "HOKI",
+      "change_pct": -3.03,
+      "move_30min": -3.03,
+      "label": "HOKI -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -173.99
+          },
+          {
+            "ticker": "MLPL",
+            "change_pct": -11.32,
+            "contribution_score": -153.5
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.84
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IPTV",
+      "name": "PT MNC Vision Networks Tbk",
+      "change_pct": -6.25,
+      "move_30min": -6.25,
+      "label": "IPTV -6.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -173.99
+          },
+          {
+            "ticker": "MLPL",
+            "change_pct": -11.32,
+            "contribution_score": -153.5
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.84
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GSMF",
+      "name": "PT Equity Development Investment Tbk",
+      "change_pct": -3.03,
+      "move_30min": -4.48,
+      "label": "GSMF -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -173.99
+          },
+          {
+            "ticker": "MLPL",
+            "change_pct": -11.32,
+            "contribution_score": -153.5
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.84
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BCIC",
+      "name": "BCIC",
+      "change_pct": 0,
+      "move_30min": 7.14,
+      "label": "BCIC +7.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20.87,
+            "contribution_score": 351.62
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 172.44
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 164.33
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NELY",
+      "name": "PT Pelayaran Nelly Dwi Putri Tbk",
+      "change_pct": -4.91,
+      "move_30min": -3.13,
+      "label": "NELY -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -173.99
+          },
+          {
+            "ticker": "MLPL",
+            "change_pct": -11.32,
+            "contribution_score": -153.5
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.84
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PNSE",
+      "name": "Pudjiadi & Sons Tbk.",
+      "change_pct": -3.73,
+      "move_30min": -4.44,
+      "label": "PNSE -4.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -173.99
+          },
+          {
+            "ticker": "MLPL",
+            "change_pct": -11.32,
+            "contribution_score": -153.5
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.84
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T07:45:43.292Z",
       "status": "active",
       "summary": null
     }
