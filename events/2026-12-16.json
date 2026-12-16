@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T04:30:43.022Z",
+  "generated_at": "2026-12-16T04:45:43.074Z",
   "events": [
     {
       "type": "breadth_up",
@@ -5194,49 +5194,6 @@
       "summary": null
     },
     {
-      "type": "rapid_down",
-      "ticker": "BSML",
-      "name": "PT Bank Sahabat Sampoerna",
-      "change_pct": 1.84,
-      "move_30min": -9.29,
-      "label": "BSML -9.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "FILM",
-            "change_pct": 20,
-            "contribution_score": 333.32
-          },
-          {
-            "ticker": "NETV",
-            "change_pct": 11.11,
-            "contribution_score": 171.42
-          },
-          {
-            "ticker": "BTEK",
-            "change_pct": 11.11,
-            "contribution_score": 161.29
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-16T04:30:43.022Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_up",
       "ticker": "ACST",
       "name": "PT Acset Indonusa Tbk",
@@ -5625,6 +5582,49 @@
     },
     {
       "type": "rapid_down",
+      "ticker": "BSML",
+      "name": "PT Bank Sahabat Sampoerna",
+      "change_pct": -3.68,
+      "move_30min": -3.68,
+      "label": "BSML -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "COCO",
+            "change_pct": -11.43,
+            "contribution_score": -172.74
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -10,
+            "contribution_score": -135.22
+          },
+          {
+            "ticker": "SNLK",
+            "change_pct": -12.82,
+            "contribution_score": -132.55
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:45:43.074Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
       "ticker": "MDLN",
       "name": "PT Modernland Realty Tbk",
       "change_pct": -6.25,
@@ -5646,7 +5646,7 @@
           {
             "ticker": "COCO",
             "change_pct": -11.43,
-            "contribution_score": -172.36
+            "contribution_score": -172.74
           },
           {
             "ticker": "ASMI",
@@ -5656,13 +5656,99 @@
           {
             "ticker": "SNLK",
             "change_pct": -12.82,
-            "contribution_score": -132.07
+            "contribution_score": -132.55
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-16T04:30:43.022Z",
+      "detected_at": "2026-12-16T04:45:43.074Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": -7.69,
+      "label": "PPRO -7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20.87,
+            "contribution_score": 348.99
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 171.53
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 161.37
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:45:43.074Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BKDP",
+      "name": "Bukit Darmo Property Tbk",
+      "change_pct": 2.61,
+      "move_30min": -3.28,
+      "label": "BKDP -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 20.87,
+            "contribution_score": 348.99
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": 11.11,
+            "contribution_score": 171.53
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 11.11,
+            "contribution_score": 161.37
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-16T04:45:43.074Z",
       "status": "active",
       "summary": null
     }
