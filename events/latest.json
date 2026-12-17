@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-17T03:45:43.000Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:00:43.162Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BSWD",
+      "name": "PT Bank Of India Indonesia Tbk",
+      "change_pct": -5.74,
+      "move_30min": -5.74,
+      "label": "BSWD -5.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LAND",
+            "change_pct": -11.43,
+            "contribution_score": -121.7
+          },
+          {
+            "ticker": "BNBR",
+            "change_pct": -7.32,
+            "contribution_score": -114.4
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.8,
+            "contribution_score": -99.47
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T03:45:43.000Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SHIP",
+      "name": "PT Sillo Maritime Perdana Tbk",
+      "change_pct": -6.65,
+      "move_30min": -6.36,
+      "label": "SHIP -6.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LAND",
+            "change_pct": -11.43,
+            "contribution_score": -121.7
+          },
+          {
+            "ticker": "BNBR",
+            "change_pct": -7.32,
+            "contribution_score": -114.4
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.8,
+            "contribution_score": -99.47
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T03:45:43.000Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": -3.23,
+      "move_30min": -3.23,
+      "label": "NETV -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LAND",
+            "change_pct": -11.43,
+            "contribution_score": -121.7
+          },
+          {
+            "ticker": "BNBR",
+            "change_pct": -7.32,
+            "contribution_score": -114.4
+          },
+          {
+            "ticker": "INPS",
+            "change_pct": -9.8,
+            "contribution_score": -99.47
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T03:45:43.000Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": 9.09,
+      "label": "PPRO +9.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 17.48,
+            "contribution_score": 302.4
+          },
+          {
+            "ticker": "LPIN",
+            "change_pct": 19.92,
+            "contribution_score": 287.21
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.7,
+            "contribution_score": 161.12
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T03:45:43.000Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
