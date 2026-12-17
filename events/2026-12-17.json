@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T02:30:43.056Z",
+  "generated_at": "2026-12-17T02:45:43.037Z",
   "events": [
     {
       "type": "breadth_up",
@@ -31,49 +31,6 @@
         "macro_active": null
       },
       "detected_at": "2026-12-17T02:00:43.162Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_up",
-      "ticker": "FILM",
-      "name": "PT.MD Entertainment Tbk",
-      "change_pct": 15.38,
-      "move_30min": 15.38,
-      "label": "FILM +15.4% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "FILM",
-            "change_pct": 15.38,
-            "contribution_score": 254.48
-          },
-          {
-            "ticker": "LPIN",
-            "change_pct": 16.74,
-            "contribution_score": 218.74
-          },
-          {
-            "ticker": "DOID",
-            "change_pct": 9.7,
-            "contribution_score": 158.09
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-17T02:30:43.056Z",
       "status": "active",
       "summary": null
     },
@@ -466,49 +423,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "LUCY",
-      "name": "PT Lima Dua Lima Tiga Tbk",
-      "change_pct": -3.39,
-      "move_30min": -3.39,
-      "label": "LUCY -3.4% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASMI",
-            "change_pct": -15,
-            "contribution_score": -161.06
-          },
-          {
-            "ticker": "TAXI",
-            "change_pct": -11.11,
-            "contribution_score": -149.03
-          },
-          {
-            "ticker": "WMUU",
-            "change_pct": -9.76,
-            "contribution_score": -126.92
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-17T02:30:43.056Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "GMFI",
       "name": "PT Garuda Maintenance Facility Aero Asia Tbk",
       "change_pct": -5.41,
@@ -810,49 +724,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "ASPI",
-      "name": "PT Asuransi Sinar Mas",
-      "change_pct": -5.43,
-      "move_30min": -5.43,
-      "label": "ASPI -5.4% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "ASMI",
-            "change_pct": -15,
-            "contribution_score": -161.06
-          },
-          {
-            "ticker": "TAXI",
-            "change_pct": -11.11,
-            "contribution_score": -149.03
-          },
-          {
-            "ticker": "WMUU",
-            "change_pct": -9.76,
-            "contribution_score": -126.92
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-17T02:30:43.056Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "JAWA",
       "name": "PT Jaya Agra Wattie Tbk",
       "change_pct": -9.18,
@@ -1067,12 +938,12 @@
       "summary": null
     },
     {
-      "type": "rapid_down",
-      "ticker": "OMRE",
-      "name": "PT Indonesia Prima Property Tbk",
-      "change_pct": -4.32,
-      "move_30min": -4.32,
-      "label": "OMRE -4.3% dalam 30 menit",
+      "type": "rapid_up",
+      "ticker": "FILM",
+      "name": "PT.MD Entertainment Tbk",
+      "change_pct": 16.78,
+      "move_30min": 14.38,
+      "label": "FILM +14.4% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -1087,25 +958,154 @@
         ],
         "tickers": [
           {
-            "ticker": "ASMI",
-            "change_pct": -15,
-            "contribution_score": -161.06
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
           },
           {
             "ticker": "TAXI",
-            "change_pct": -11.11,
-            "contribution_score": -149.03
+            "change_pct": 11.11,
+            "contribution_score": 163.17
           },
           {
-            "ticker": "WMUU",
-            "change_pct": -9.76,
-            "contribution_score": -126.92
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-17T02:30:43.056Z",
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "LUCY",
+      "name": "PT Lima Dua Lima Tiga Tbk",
+      "change_pct": -3.39,
+      "move_30min": -5,
+      "label": "LUCY -5.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ASPI",
+      "name": "PT Asuransi Sinar Mas",
+      "change_pct": -5.43,
+      "move_30min": -5.43,
+      "label": "ASPI -5.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OMRE",
+      "name": "PT Indonesia Prima Property Tbk",
+      "change_pct": -4.32,
+      "move_30min": -4.84,
+      "label": "OMRE -4.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
       "status": "active",
       "summary": null
     },
@@ -1114,8 +1114,8 @@
       "ticker": "SMMT",
       "name": "Golden Eagle Energy Tbk.",
       "change_pct": -4.44,
-      "move_30min": -4.44,
-      "label": "SMMT -4.4% dalam 30 menit",
+      "move_30min": -3.56,
+      "label": "SMMT -3.6% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -1130,25 +1130,885 @@
         ],
         "tickers": [
           {
-            "ticker": "ASMI",
-            "change_pct": -15,
-            "contribution_score": -161.06
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
           },
           {
-            "ticker": "TAXI",
-            "change_pct": -11.11,
-            "contribution_score": -149.03
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
           },
           {
-            "ticker": "WMUU",
-            "change_pct": -9.76,
-            "contribution_score": -126.92
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-17T02:30:43.056Z",
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "KOTA",
+      "name": "KOTA",
+      "change_pct": 0,
+      "move_30min": -3.64,
+      "label": "KOTA -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 11.11,
+      "move_30min": 11.11,
+      "label": "TAXI +11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MDIA",
+      "name": "PT Intermedia Capital Tbk",
+      "change_pct": 0,
+      "move_30min": -8,
+      "label": "MDIA -8.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BBKP",
+      "name": "PT Bank KB Indonesia Tbk",
+      "change_pct": -6.06,
+      "move_30min": -6.06,
+      "label": "BBKP -6.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "CITY",
+      "name": "CITY",
+      "change_pct": 6.4,
+      "move_30min": -8.28,
+      "label": "CITY -8.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BMTR",
+      "name": "BMTR",
+      "change_pct": -1.43,
+      "move_30min": -4.17,
+      "label": "BMTR -4.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BLTA",
+      "name": "PT Berlian Laju Tanker Tbk",
+      "change_pct": 0,
+      "move_30min": -3.57,
+      "label": "BLTA -3.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "HOKI",
+      "name": "HOKI",
+      "change_pct": 0,
+      "move_30min": -3.13,
+      "label": "HOKI -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "TBIG",
+      "name": "PT Tower Bersama Infrastructure Tbk",
+      "change_pct": 1.15,
+      "move_30min": 8.64,
+      "label": "TBIG +8.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "KICI",
+      "name": "PT Kedaung Indah Can Tbk",
+      "change_pct": 2.13,
+      "move_30min": -4,
+      "label": "KICI -4.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "AYLS",
+      "name": "Arkayana Lestari Grup Tbk.",
+      "change_pct": -5.19,
+      "move_30min": -3.03,
+      "label": "AYLS -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "AMAR",
+      "name": "PT Bank Amar Indonesia Tbk",
+      "change_pct": 0,
+      "move_30min": -3.01,
+      "label": "AMAR -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BAPI",
+      "name": "BAPI",
+      "change_pct": 0,
+      "move_30min": -7.14,
+      "label": "BAPI -7.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "RANC",
+      "name": "RANC",
+      "change_pct": 0.83,
+      "move_30min": -3.2,
+      "label": "RANC -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ESTA",
+      "name": "Esta Multi Usaha Tbk.",
+      "change_pct": -2.34,
+      "move_30min": -3.85,
+      "label": "ESTA -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "LPCK",
+      "name": "PT Lippo Cikarang Tbk",
+      "change_pct": -2.16,
+      "move_30min": -3.4,
+      "label": "LPCK -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BEEF",
+      "name": "PT Estika Tata Tiara Tbk",
+      "change_pct": -3.16,
+      "move_30min": -3.77,
+      "label": "BEEF -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "JIHD",
+      "name": "JIHD",
+      "change_pct": -2.63,
+      "move_30min": -3.9,
+      "label": "JIHD -3.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IMJS",
+      "name": "IMJS",
+      "change_pct": -3.08,
+      "move_30min": -3.08,
+      "label": "IMJS -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -157.09
+          },
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -111.37
+          },
+          {
+            "ticker": "BBKP",
+            "change_pct": -6.06,
+            "contribution_score": -85.76
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SAME",
+      "name": "PT Sarana Meditama Metropolitan Tbk",
+      "change_pct": 0,
+      "move_30min": -3.45,
+      "label": "SAME -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 284.96
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": 11.11,
+            "contribution_score": 163.17
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 149.62
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T02:45:43.037Z",
       "status": "active",
       "summary": null
     }
