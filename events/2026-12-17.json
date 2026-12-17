@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T03:45:43.000Z",
+  "generated_at": "2026-12-17T04:00:43.157Z",
   "events": [
     {
       "type": "breadth_up",
@@ -3346,49 +3346,6 @@
       "summary": null
     },
     {
-      "type": "rapid_down",
-      "ticker": "NETV",
-      "name": "PT MDTV Media Technologies Tbk",
-      "change_pct": -3.23,
-      "move_30min": -3.23,
-      "label": "NETV -3.2% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LAND",
-            "change_pct": -11.43,
-            "contribution_score": -121.7
-          },
-          {
-            "ticker": "BNBR",
-            "change_pct": -7.32,
-            "contribution_score": -114.4
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.8,
-            "contribution_score": -99.47
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-17T03:45:43.000Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_up",
       "ticker": "PPRO",
       "name": "PT Pembangunan Perumahan Properti Tbk",
@@ -3422,49 +3379,6 @@
             "ticker": "DOID",
             "change_pct": 9.7,
             "contribution_score": 161.12
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-17T03:45:43.000Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "LAND",
-      "name": "LAND",
-      "change_pct": -11.43,
-      "move_30min": -3.13,
-      "label": "LAND -3.1% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LAND",
-            "change_pct": -11.43,
-            "contribution_score": -121.7
-          },
-          {
-            "ticker": "BNBR",
-            "change_pct": -7.32,
-            "contribution_score": -114.4
-          },
-          {
-            "ticker": "INPS",
-            "change_pct": -9.8,
-            "contribution_score": -99.47
           }
         ],
         "foreign_flow": null,
@@ -3605,11 +3519,11 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "SOHO",
-      "name": "PT Soho Global Health Tbk",
-      "change_pct": -0.47,
-      "move_30min": -3.2,
-      "label": "SOHO -3.2% dalam 30 menit",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": -3.23,
+      "move_30min": -6.25,
+      "label": "NETV -6.3% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -3624,25 +3538,455 @@
         ],
         "tickers": [
           {
-            "ticker": "LAND",
-            "change_pct": -11.43,
-            "contribution_score": -121.7
+            "ticker": "HRME",
+            "change_pct": -18,
+            "contribution_score": -257.74
           },
           {
-            "ticker": "BNBR",
-            "change_pct": -7.32,
-            "contribution_score": -114.4
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -168.32
           },
           {
-            "ticker": "INPS",
-            "change_pct": -9.8,
-            "contribution_score": -99.47
+            "ticker": "WMUU",
+            "change_pct": -9.76,
+            "contribution_score": -144.75
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-17T03:45:43.000Z",
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "LAND",
+      "name": "LAND",
+      "change_pct": -11.43,
+      "move_30min": -3.13,
+      "label": "LAND -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "HRME",
+            "change_pct": -18,
+            "contribution_score": -257.74
+          },
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -168.32
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -9.76,
+            "contribution_score": -144.75
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SOHO",
+      "name": "PT Soho Global Health Tbk",
+      "change_pct": -0.47,
+      "move_30min": -4.05,
+      "label": "SOHO -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 289.84
+          },
+          {
+            "ticker": "LPIN",
+            "change_pct": 18.9,
+            "contribution_score": 273.41
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 150.73
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "KOTA",
+      "name": "KOTA",
+      "change_pct": -1.89,
+      "move_30min": -3.7,
+      "label": "KOTA -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "HRME",
+            "change_pct": -18,
+            "contribution_score": -257.74
+          },
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -168.32
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -9.76,
+            "contribution_score": -144.75
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": 0,
+      "move_30min": -3.45,
+      "label": "ANDI -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 289.84
+          },
+          {
+            "ticker": "LPIN",
+            "change_pct": 18.9,
+            "contribution_score": 273.41
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 150.73
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BABP",
+      "name": "PT Bank MNC Internasional Tbk",
+      "change_pct": 0,
+      "move_30min": -5,
+      "label": "BABP -5.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": 16.78,
+            "contribution_score": 289.84
+          },
+          {
+            "ticker": "LPIN",
+            "change_pct": 18.9,
+            "contribution_score": 273.41
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 9.09,
+            "contribution_score": 150.73
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BCAP",
+      "name": "PT MNC Kapital Indonesia Tbk",
+      "change_pct": -5.26,
+      "move_30min": -5.26,
+      "label": "BCAP -5.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "HRME",
+            "change_pct": -18,
+            "contribution_score": -257.74
+          },
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -168.32
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -9.76,
+            "contribution_score": -144.75
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OBMD",
+      "name": "OBM Drilchem Tbk.",
+      "change_pct": -1.28,
+      "move_30min": -3.14,
+      "label": "OBMD -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "HRME",
+            "change_pct": -18,
+            "contribution_score": -257.74
+          },
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -168.32
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -9.76,
+            "contribution_score": -144.75
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MMLP",
+      "name": "PT Mega Manunggal Property Tbk",
+      "change_pct": -0.89,
+      "move_30min": -3.48,
+      "label": "MMLP -3.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "HRME",
+            "change_pct": -18,
+            "contribution_score": -257.74
+          },
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -168.32
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -9.76,
+            "contribution_score": -144.75
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "LIFE",
+      "name": "LIFE",
+      "change_pct": -5.8,
+      "move_30min": -5.8,
+      "label": "LIFE -5.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "HRME",
+            "change_pct": -18,
+            "contribution_score": -257.74
+          },
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -168.32
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -9.76,
+            "contribution_score": -144.75
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "DMND",
+      "name": "PT Diamond Food Indonesia Tbk",
+      "change_pct": -0.92,
+      "move_30min": -5.26,
+      "label": "DMND -5.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "HRME",
+            "change_pct": -18,
+            "contribution_score": -257.74
+          },
+          {
+            "ticker": "KKES",
+            "change_pct": -14.29,
+            "contribution_score": -168.32
+          },
+          {
+            "ticker": "WMUU",
+            "change_pct": -9.76,
+            "contribution_score": -144.75
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-17T04:00:43.157Z",
       "status": "active",
       "summary": null
     }
