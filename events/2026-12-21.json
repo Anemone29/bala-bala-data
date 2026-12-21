@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T07:00:43.307Z",
+  "generated_at": "2026-12-21T07:15:43.153Z",
   "events": [
     {
       "type": "breadth_up",
@@ -6937,23 +6937,23 @@
           {
             "ticker": "COCO",
             "change_pct": 26.32,
-            "contribution_score": 491.55
+            "contribution_score": 492.05
           },
           {
             "ticker": "PICO",
-            "change_pct": 13.14,
-            "contribution_score": 212.33
+            "change_pct": 14.6,
+            "contribution_score": 237.67
           },
           {
             "ticker": "BREN",
-            "change_pct": 9.35,
-            "contribution_score": 145.64
+            "change_pct": 12.6,
+            "contribution_score": 200.34
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-21T07:00:43.307Z",
+      "detected_at": "2026-12-21T07:15:43.153Z",
       "status": "active",
       "summary": null
     },
@@ -6962,8 +6962,8 @@
       "ticker": "MDLN",
       "name": "PT Modernland Realty Tbk",
       "change_pct": -3.23,
-      "move_30min": -3.23,
-      "label": "MDLN -3.2% dalam 30 menit",
+      "move_30min": -3.13,
+      "label": "MDLN -3.1% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -6978,25 +6978,25 @@
         ],
         "tickers": [
           {
-            "ticker": "TAXI",
-            "change_pct": -11.11,
-            "contribution_score": -147.35
+            "ticker": "COCO",
+            "change_pct": 26.32,
+            "contribution_score": 492.05
           },
           {
-            "ticker": "FILM",
-            "change_pct": -6.71,
-            "contribution_score": -97.28
+            "ticker": "PICO",
+            "change_pct": 14.6,
+            "contribution_score": 237.67
           },
           {
-            "ticker": "NETV",
-            "change_pct": -6.9,
-            "contribution_score": -97.16
+            "ticker": "BREN",
+            "change_pct": 12.6,
+            "contribution_score": 200.34
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-21T07:00:43.307Z",
+      "detected_at": "2026-12-21T07:15:43.153Z",
       "status": "active",
       "summary": null
     },
@@ -7005,8 +7005,8 @@
       "ticker": "LIFE",
       "name": "LIFE",
       "change_pct": -0.41,
-      "move_30min": -9.09,
-      "label": "LIFE -9.1% dalam 30 menit",
+      "move_30min": -8.71,
+      "label": "LIFE -8.7% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -7021,10 +7021,48 @@
         ],
         "tickers": [
           {
-            "ticker": "TAXI",
-            "change_pct": -11.11,
-            "contribution_score": -147.35
+            "ticker": "COCO",
+            "change_pct": 26.32,
+            "contribution_score": 492.05
           },
+          {
+            "ticker": "PICO",
+            "change_pct": 14.6,
+            "contribution_score": 237.67
+          },
+          {
+            "ticker": "BREN",
+            "change_pct": 12.6,
+            "contribution_score": 200.34
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-21T07:15:43.153Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "change_pct": -4.17,
+      "move_30min": -4.17,
+      "label": "GOTO -4.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
           {
             "ticker": "FILM",
             "change_pct": -6.71,
@@ -7033,13 +7071,276 @@
           {
             "ticker": "NETV",
             "change_pct": -6.9,
-            "contribution_score": -97.16
+            "contribution_score": -97.26
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -6.67,
+            "contribution_score": -85.94
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-21T07:00:43.307Z",
+      "detected_at": "2026-12-21T07:15:43.153Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PURA",
+      "name": "PT Surya Pertiwi Tbk",
+      "change_pct": -5.26,
+      "move_30min": -5.26,
+      "label": "PURA -5.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": -6.71,
+            "contribution_score": -97.28
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": -6.9,
+            "contribution_score": -97.26
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -6.67,
+            "contribution_score": -85.94
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-21T07:15:43.153Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IPTV",
+      "name": "PT MNC Vision Networks Tbk",
+      "change_pct": -6.25,
+      "move_30min": -6.25,
+      "label": "IPTV -6.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": -6.71,
+            "contribution_score": -97.28
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": -6.9,
+            "contribution_score": -97.26
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -6.67,
+            "contribution_score": -85.94
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-21T07:15:43.153Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WEGE",
+      "name": "WEGE",
+      "change_pct": -3.7,
+      "move_30min": -3.7,
+      "label": "WEGE -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": -6.71,
+            "contribution_score": -97.28
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": -6.9,
+            "contribution_score": -97.26
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -6.67,
+            "contribution_score": -85.94
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-21T07:15:43.153Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "RICY",
+      "name": "RICY",
+      "change_pct": -1.85,
+      "move_30min": -5.36,
+      "label": "RICY -5.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": -6.71,
+            "contribution_score": -97.28
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": -6.9,
+            "contribution_score": -97.26
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -6.67,
+            "contribution_score": -85.94
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-21T07:15:43.153Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BNLI",
+      "name": "PT Bank Permata Tbk",
+      "change_pct": -1.38,
+      "move_30min": -3.7,
+      "label": "BNLI -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": -6.71,
+            "contribution_score": -97.28
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": -6.9,
+            "contribution_score": -97.26
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -6.67,
+            "contribution_score": -85.94
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-21T07:15:43.153Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "POLI",
+      "name": "POLI",
+      "change_pct": -6.4,
+      "move_30min": -4.88,
+      "label": "POLI -4.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FILM",
+            "change_pct": -6.71,
+            "contribution_score": -97.28
+          },
+          {
+            "ticker": "NETV",
+            "change_pct": -6.9,
+            "contribution_score": -97.26
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -6.67,
+            "contribution_score": -85.94
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-21T07:15:43.153Z",
       "status": "active",
       "summary": null
     }
