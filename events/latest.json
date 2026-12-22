@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-22T02:30:49.141Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:00:48.189Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "AYLS",
+      "name": "Arkayana Lestari Grup Tbk.",
+      "change_pct": 10.77,
+      "move_30min": 10.77,
+      "label": "AYLS +10.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 15.79,
+            "contribution_score": 184.66
+          },
+          {
+            "ticker": "AYLS",
+            "change_pct": 10.77,
+            "contribution_score": 156.73
+          },
+          {
+            "ticker": "ECII",
+            "change_pct": 8,
+            "contribution_score": 97.41
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:30:49.141Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WMUU",
+      "name": "Widodo Makmur Unggas Tbk.",
+      "change_pct": -3.03,
+      "move_30min": -3.03,
+      "label": "WMUU -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PICO",
+            "change_pct": -6.71,
+            "contribution_score": -87.29
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -5.36,
+            "contribution_score": -67.31
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -5.56,
+            "contribution_score": -57.71
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:30:49.141Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ANDI",
+      "name": "PT Andira Agro, Tbk",
+      "change_pct": -3.45,
+      "move_30min": -3.45,
+      "label": "ANDI -3.4% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PICO",
+            "change_pct": -6.71,
+            "contribution_score": -87.29
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -5.36,
+            "contribution_score": -67.31
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -5.56,
+            "contribution_score": -57.71
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:30:49.141Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PICO",
+      "name": "PT Pelangi Indah Canindo Tbk",
+      "change_pct": -6.71,
+      "move_30min": -6.71,
+      "label": "PICO -6.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PICO",
+            "change_pct": -6.71,
+            "contribution_score": -87.29
+          },
+          {
+            "ticker": "AKKU",
+            "change_pct": -5.36,
+            "contribution_score": -67.31
+          },
+          {
+            "ticker": "ASMI",
+            "change_pct": -5.56,
+            "contribution_score": -57.71
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:30:49.141Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
