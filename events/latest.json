@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-22T02:45:47.354Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:00:48.189Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "AYLS",
+      "name": "Arkayana Lestari Grup Tbk.",
+      "change_pct": 21.54,
+      "move_30min": 8.22,
+      "label": "AYLS +8.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ECII",
+            "change_pct": 33,
+            "contribution_score": 491.11
+          },
+          {
+            "ticker": "AYLS",
+            "change_pct": 21.54,
+            "contribution_score": 332.25
+          },
+          {
+            "ticker": "IPTV",
+            "change_pct": 13.33,
+            "contribution_score": 179.09
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:45:47.354Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "ECII",
+      "name": "PT Electronic City Indonesia Tbk",
+      "change_pct": 33,
+      "move_30min": 22.02,
+      "label": "ECII +22.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ECII",
+            "change_pct": 33,
+            "contribution_score": 491.11
+          },
+          {
+            "ticker": "AYLS",
+            "change_pct": 21.54,
+            "contribution_score": 332.25
+          },
+          {
+            "ticker": "IPTV",
+            "change_pct": 13.33,
+            "contribution_score": 179.09
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:45:47.354Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "EPMT",
+      "name": "PT Enseval Putera Megatrading Tbk",
+      "change_pct": -6.84,
+      "move_30min": -4.15,
+      "label": "EPMT -4.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GPRA",
+            "change_pct": -6.52,
+            "contribution_score": -96.44
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": -6.71,
+            "contribution_score": -88.06
+          },
+          {
+            "ticker": "MLPT",
+            "change_pct": -8.05,
+            "contribution_score": -73.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:45:47.354Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "COCO",
+      "name": "PT Wahana Interfood Nusantara Tbk",
+      "change_pct": -1.37,
+      "move_30min": -7.69,
+      "label": "COCO -7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GPRA",
+            "change_pct": -6.52,
+            "contribution_score": -96.44
+          },
+          {
+            "ticker": "PICO",
+            "change_pct": -6.71,
+            "contribution_score": -88.06
+          },
+          {
+            "ticker": "MLPT",
+            "change_pct": -8.05,
+            "contribution_score": -73.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-22T02:45:47.354Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
