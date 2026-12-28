@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-28T03:16:01.781Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T02:01:01.600Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "POLA",
+      "name": "POLA",
+      "change_pct": -6.43,
+      "move_30min": -8.05,
+      "label": "POLA -8.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -128.33
+          },
+          {
+            "ticker": "POLA",
+            "change_pct": -6.43,
+            "contribution_score": -97.39
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -6.59,
+            "contribution_score": -92.95
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T03:16:01.781Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PICO",
+      "name": "PT Pelangi Indah Canindo Tbk",
+      "change_pct": 11.84,
+      "move_30min": -5.29,
+      "label": "PICO -5.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TOBA",
+            "change_pct": 13.25,
+            "contribution_score": 218.37
+          },
+          {
+            "ticker": "FILM",
+            "change_pct": 11.76,
+            "contribution_score": 193.39
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 10.8,
+            "contribution_score": 186.63
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T03:16:01.781Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "FILM",
+      "name": "PT.MD Entertainment Tbk",
+      "change_pct": 16.18,
+      "move_30min": 7.8,
+      "label": "FILM +7.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TOBA",
+            "change_pct": 13.25,
+            "contribution_score": 218.37
+          },
+          {
+            "ticker": "FILM",
+            "change_pct": 11.76,
+            "contribution_score": 193.39
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 10.8,
+            "contribution_score": 186.63
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T03:16:01.781Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TFAS",
+      "name": "PT Telefast Indonesia Tbk",
+      "change_pct": 7.83,
+      "move_30min": -10.61,
+      "label": "TFAS -10.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TOBA",
+            "change_pct": 13.25,
+            "contribution_score": 218.37
+          },
+          {
+            "ticker": "FILM",
+            "change_pct": 11.76,
+            "contribution_score": 193.39
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 10.8,
+            "contribution_score": 186.63
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T03:16:01.781Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
