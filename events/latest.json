@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-28T03:31:01.618Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T02:01:01.600Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PICO",
+      "name": "PT Pelangi Indah Canindo Tbk",
+      "change_pct": 11.84,
+      "move_30min": -5.29,
+      "label": "PICO -5.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TOBA",
+            "change_pct": 13.86,
+            "contribution_score": 229.27
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 11.93,
+            "contribution_score": 207.82
+          },
+          {
+            "ticker": "FILM",
+            "change_pct": 11.03,
+            "contribution_score": 182.43
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T03:31:01.618Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TFAS",
+      "name": "PT Telefast Indonesia Tbk",
+      "change_pct": 7.83,
+      "move_30min": -3.23,
+      "label": "TFAS -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "TOBA",
+            "change_pct": 13.86,
+            "contribution_score": 229.27
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 11.93,
+            "contribution_score": 207.82
+          },
+          {
+            "ticker": "FILM",
+            "change_pct": 11.03,
+            "contribution_score": 182.43
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T03:31:01.618Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "change_pct": -4,
+      "move_30min": -4,
+      "label": "GOTO -4.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BTEK",
+            "change_pct": -11.11,
+            "contribution_score": -152.12
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -129.78
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -6.59,
+            "contribution_score": -92.99
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T03:31:01.618Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": -4,
+      "move_30min": -4,
+      "label": "NETV -4.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BTEK",
+            "change_pct": -11.11,
+            "contribution_score": -152.12
+          },
+          {
+            "ticker": "TAXI",
+            "change_pct": -11.11,
+            "contribution_score": -129.78
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -6.59,
+            "contribution_score": -92.99
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T03:31:01.618Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
