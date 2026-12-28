@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-28T06:46:01.418Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T02:01:01.600Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ACST",
+      "name": "PT Acset Indonusa Tbk",
+      "change_pct": -8.16,
+      "move_30min": -3.23,
+      "label": "ACST -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -97.81
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -6.59,
+            "contribution_score": -93.17
+          },
+          {
+            "ticker": "GMFI",
+            "change_pct": -6.67,
+            "contribution_score": -93.06
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T06:46:01.418Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OBAT",
+      "name": "PT Famon Awal Bros Sedaya Tbk",
+      "change_pct": -2.52,
+      "move_30min": -4.13,
+      "label": "OBAT -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -97.81
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -6.59,
+            "contribution_score": -93.17
+          },
+          {
+            "ticker": "GMFI",
+            "change_pct": -6.67,
+            "contribution_score": -93.06
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T06:46:01.418Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WEGE",
+      "name": "WEGE",
+      "change_pct": 0,
+      "move_30min": -3.85,
+      "label": "WEGE -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.84,
+            "contribution_score": 351.49
+          },
+          {
+            "ticker": "GMTD",
+            "change_pct": 25,
+            "contribution_score": 274.05
+          },
+          {
+            "ticker": "DOID",
+            "change_pct": 13.07,
+            "contribution_score": 230.12
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T06:46:01.418Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ASMI",
+      "name": "ASMI",
+      "change_pct": -5.56,
+      "move_30min": -5.56,
+      "label": "ASMI -5.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "PPRO",
+            "change_pct": -8.33,
+            "contribution_score": -97.81
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -6.59,
+            "contribution_score": -93.17
+          },
+          {
+            "ticker": "GMFI",
+            "change_pct": -6.67,
+            "contribution_score": -93.06
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-28T06:46:01.418Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
