@@ -1,4 +1,207 @@
 {
   "generated_at": "2026-12-29T06:45:17.110Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -82.2,
+      "label": "81% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BTEK",
+            "change_pct": -11.11,
+            "contribution_score": -145.01
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.15
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.52
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T06:45:17.110Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -84.2,
+      "label": "83% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.04
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.1
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -97.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T05:00:17.568Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T02:00:17.886Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": -4,
+      "move_30min": -4,
+      "label": "NETV -4.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BTEK",
+            "change_pct": -11.11,
+            "contribution_score": -145.01
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.15
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.52
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T06:45:17.110Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": -11.11,
+      "move_30min": -11.11,
+      "label": "BTEK -11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "BTEK",
+            "change_pct": -11.11,
+            "contribution_score": -145.01
+          },
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.15
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.52
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T06:45:17.110Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
