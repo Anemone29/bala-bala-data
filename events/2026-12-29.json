@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T06:45:17.110Z",
+  "generated_at": "2026-12-29T07:00:17.798Z",
   "events": [
     {
       "type": "breadth_up",
@@ -10483,48 +10483,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -82.2,
-      "label": "81% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "BTEK",
-            "change_pct": -11.11,
-            "contribution_score": -145.01
-          },
-          {
-            "ticker": "LUCY",
-            "change_pct": -8.77,
-            "contribution_score": -113.15
-          },
-          {
-            "ticker": "BRMS",
-            "change_pct": -6.19,
-            "contribution_score": -106.52
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T06:45:17.110Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "NETV",
       "name": "PT MDTV Media Technologies Tbk",
@@ -10654,141 +10612,12 @@
       "summary": null
     },
     {
-      "type": "rapid_up",
-      "ticker": "ECII",
-      "name": "PT Electronic City Indonesia Tbk",
-      "change_pct": 16.67,
-      "move_30min": 25,
-      "label": "ECII +25.0% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "GOLD",
-            "change_pct": 24.38,
-            "contribution_score": 334.35
-          },
-          {
-            "ticker": "GMTD",
-            "change_pct": 24.39,
-            "contribution_score": 308.73
-          },
-          {
-            "ticker": "ECII",
-            "change_pct": 16.67,
-            "contribution_score": 238.46
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T06:45:17.110Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_up",
-      "ticker": "ASPI",
-      "name": "PT Asuransi Sinar Mas",
-      "change_pct": 8.7,
-      "move_30min": 10.62,
-      "label": "ASPI +10.6% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "GOLD",
-            "change_pct": 24.38,
-            "contribution_score": 334.35
-          },
-          {
-            "ticker": "GMTD",
-            "change_pct": 24.39,
-            "contribution_score": 308.73
-          },
-          {
-            "ticker": "ECII",
-            "change_pct": 16.67,
-            "contribution_score": 238.46
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T06:45:17.110Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "BIPP",
       "name": "PT Bhuwanatala Indah Permai Tbk",
       "change_pct": -6.06,
       "move_30min": -3.13,
       "label": "BIPP -3.1% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "BTEK",
-            "change_pct": -11.11,
-            "contribution_score": -145.01
-          },
-          {
-            "ticker": "LUCY",
-            "change_pct": -8.77,
-            "contribution_score": -113.15
-          },
-          {
-            "ticker": "BRMS",
-            "change_pct": -6.19,
-            "contribution_score": -106.52
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T06:45:17.110Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "BCAP",
-      "name": "PT MNC Kapital Indonesia Tbk",
-      "change_pct": -5.56,
-      "move_30min": -5.56,
-      "label": "BCAP -5.6% dalam 30 menit",
       "drivers": {
         "sectors": [
           {
@@ -10869,12 +10698,11 @@
       "summary": null
     },
     {
-      "type": "rapid_down",
-      "ticker": "POLI",
-      "name": "POLI",
-      "change_pct": -6.5,
-      "move_30min": -6.5,
-      "label": "POLI -6.5% dalam 30 menit",
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -82.2,
+      "label": "78% saham melemah",
       "drivers": {
         "sectors": [
           {
@@ -10889,25 +10717,369 @@
         ],
         "tickers": [
           {
-            "ticker": "BTEK",
-            "change_pct": -11.11,
-            "contribution_score": -145.01
-          },
-          {
             "ticker": "LUCY",
             "change_pct": -8.77,
-            "contribution_score": -113.15
+            "contribution_score": -113.62
           },
           {
-            "ticker": "BRMS",
-            "change_pct": -6.19,
-            "contribution_score": -106.52
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.91
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -99.01
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-29T06:45:17.110Z",
+      "detected_at": "2026-12-29T07:00:17.798Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "ECII",
+      "name": "PT Electronic City Indonesia Tbk",
+      "change_pct": 22.67,
+      "move_30min": 29.58,
+      "label": "ECII +29.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ECII",
+            "change_pct": 22.67,
+            "contribution_score": 347.83
+          },
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 335.64
+          },
+          {
+            "ticker": "GMTD",
+            "change_pct": 24.39,
+            "contribution_score": 309.24
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T07:00:17.798Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "ASPI",
+      "name": "PT Asuransi Sinar Mas",
+      "change_pct": 8.7,
+      "move_30min": 7.14,
+      "label": "ASPI +7.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ECII",
+            "change_pct": 22.67,
+            "contribution_score": 347.83
+          },
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 335.64
+          },
+          {
+            "ticker": "GMTD",
+            "change_pct": 24.39,
+            "contribution_score": 309.24
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T07:00:17.798Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BCAP",
+      "name": "PT MNC Kapital Indonesia Tbk",
+      "change_pct": -5.56,
+      "move_30min": -5.56,
+      "label": "BCAP -5.6% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.62
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.91
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -99.01
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T07:00:17.798Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "POLI",
+      "name": "POLI",
+      "change_pct": -6.5,
+      "move_30min": -3.33,
+      "label": "POLI -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.62
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.91
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -99.01
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T07:00:17.798Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BMTR",
+      "name": "BMTR",
+      "change_pct": -4.76,
+      "move_30min": -3.23,
+      "label": "BMTR -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.62
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.91
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -99.01
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T07:00:17.798Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 0,
+      "move_30min": 12.5,
+      "label": "BTEK +12.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ECII",
+            "change_pct": 22.67,
+            "contribution_score": 347.83
+          },
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 335.64
+          },
+          {
+            "ticker": "GMTD",
+            "change_pct": 24.39,
+            "contribution_score": 309.24
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T07:00:17.798Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "MLPT",
+      "name": "PT Multipolar Technology Tbk",
+      "change_pct": -3.76,
+      "move_30min": -3.03,
+      "label": "MLPT -3.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.62
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.91
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -99.01
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T07:00:17.798Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "JECC",
+      "name": "JECC",
+      "change_pct": -4.92,
+      "move_30min": -4.13,
+      "label": "JECC -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.62
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.91
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -99.01
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T07:00:17.798Z",
       "status": "active",
       "summary": null
     }
