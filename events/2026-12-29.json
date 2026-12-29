@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T04:45:18.277Z",
+  "generated_at": "2026-12-29T05:00:17.568Z",
   "events": [
     {
       "type": "breadth_up",
@@ -9538,48 +9538,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -84.2,
-      "label": "82% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LUCY",
-            "change_pct": -8.77,
-            "contribution_score": -112.98
-          },
-          {
-            "ticker": "INET",
-            "change_pct": -6.67,
-            "contribution_score": -103.08
-          },
-          {
-            "ticker": "ADMR",
-            "change_pct": -6.83,
-            "contribution_score": -102.94
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T04:45:18.277Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_up",
       "ticker": "GMTD",
       "name": "PT Gowa Makassar Tourism Development Tbk",
@@ -9839,49 +9797,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "HOKI",
-      "name": "HOKI",
-      "change_pct": -3.33,
-      "move_30min": -3.33,
-      "label": "HOKI -3.3% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LUCY",
-            "change_pct": -8.77,
-            "contribution_score": -112.98
-          },
-          {
-            "ticker": "INET",
-            "change_pct": -6.67,
-            "contribution_score": -103.08
-          },
-          {
-            "ticker": "ADMR",
-            "change_pct": -6.83,
-            "contribution_score": -102.94
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T04:45:18.277Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "BCAP",
       "name": "PT MNC Kapital Indonesia Tbk",
       "change_pct": -5.56,
@@ -9924,6 +9839,91 @@
       "summary": null
     },
     {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -84.2,
+      "label": "83% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.04
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.1
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -97.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T05:00:17.568Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "HOKI",
+      "name": "HOKI",
+      "change_pct": -3.33,
+      "move_30min": -3.33,
+      "label": "HOKI -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.04
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.1
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -97.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T05:00:17.568Z",
+      "status": "active",
+      "summary": null
+    },
+    {
       "type": "rapid_down",
       "ticker": "ZONE",
       "name": "Mega Perintis Tbk.",
@@ -9946,23 +9946,195 @@
           {
             "ticker": "LUCY",
             "change_pct": -8.77,
-            "contribution_score": -112.98
+            "contribution_score": -113.04
           },
           {
             "ticker": "INET",
             "change_pct": -6.67,
-            "contribution_score": -103.08
+            "contribution_score": -103.1
           },
           {
-            "ticker": "ADMR",
+            "ticker": "ARCI",
             "change_pct": -6.83,
-            "contribution_score": -102.94
+            "contribution_score": -97.66
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-29T04:45:18.277Z",
+      "detected_at": "2026-12-29T05:00:17.568Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 12.5,
+      "move_30min": 12.5,
+      "label": "TAXI +12.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 334.13
+          },
+          {
+            "ticker": "GMTD",
+            "change_pct": 21.95,
+            "contribution_score": 275.14
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 13.86,
+            "contribution_score": 192.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T05:00:17.568Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WIRG",
+      "name": "WIRG",
+      "change_pct": -6.45,
+      "move_30min": -3.33,
+      "label": "WIRG -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.04
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.1
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -97.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T05:00:17.568Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BBKP",
+      "name": "PT Bank KB Indonesia Tbk",
+      "change_pct": 0,
+      "move_30min": -3.13,
+      "label": "BBKP -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 334.13
+          },
+          {
+            "ticker": "GMTD",
+            "change_pct": 21.95,
+            "contribution_score": 275.14
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 13.86,
+            "contribution_score": 192.36
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T05:00:17.568Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BBMD",
+      "name": "PT Bank Mestika Dharma Tbk",
+      "change_pct": -2.01,
+      "move_30min": -3.94,
+      "label": "BBMD -3.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -113.04
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -103.1
+          },
+          {
+            "ticker": "ARCI",
+            "change_pct": -6.83,
+            "contribution_score": -97.66
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T05:00:17.568Z",
       "status": "active",
       "summary": null
     }
