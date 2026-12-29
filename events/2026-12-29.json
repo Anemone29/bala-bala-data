@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T03:45:17.376Z",
+  "generated_at": "2026-12-29T04:00:17.785Z",
   "events": [
     {
       "type": "breadth_up",
@@ -7646,48 +7646,6 @@
       "summary": null
     },
     {
-      "type": "breadth_down",
-      "ticker": "BREADTH",
-      "name": "Pelebaran penurunan pasar",
-      "change_pct": -82.6,
-      "label": "82% saham melemah",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LUCY",
-            "change_pct": -8.77,
-            "contribution_score": -112.75
-          },
-          {
-            "ticker": "INET",
-            "change_pct": -6.67,
-            "contribution_score": -102.86
-          },
-          {
-            "ticker": "ADMR",
-            "change_pct": -6.83,
-            "contribution_score": -102.38
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T03:45:17.376Z",
-      "status": "active",
-      "summary": null
-    },
-    {
       "type": "rapid_down",
       "ticker": "HOKI",
       "name": "HOKI",
@@ -8033,92 +7991,6 @@
     },
     {
       "type": "rapid_down",
-      "ticker": "PAMG",
-      "name": "Bima Sakti Pertiwi Tbk.",
-      "change_pct": -3.12,
-      "move_30min": -3.13,
-      "label": "PAMG -3.1% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LUCY",
-            "change_pct": -8.77,
-            "contribution_score": -112.75
-          },
-          {
-            "ticker": "INET",
-            "change_pct": -6.67,
-            "contribution_score": -102.86
-          },
-          {
-            "ticker": "ADMR",
-            "change_pct": -6.83,
-            "contribution_score": -102.38
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T03:45:17.376Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
-      "ticker": "SAPX",
-      "name": "SAPX",
-      "change_pct": -1.64,
-      "move_30min": -4.76,
-      "label": "SAPX -4.8% dalam 30 menit",
-      "drivers": {
-        "sectors": [
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          },
-          {
-            "avg_change_pct": 0
-          }
-        ],
-        "tickers": [
-          {
-            "ticker": "LUCY",
-            "change_pct": -8.77,
-            "contribution_score": -112.75
-          },
-          {
-            "ticker": "INET",
-            "change_pct": -6.67,
-            "contribution_score": -102.86
-          },
-          {
-            "ticker": "ADMR",
-            "change_pct": -6.83,
-            "contribution_score": -102.38
-          }
-        ],
-        "foreign_flow": null,
-        "macro_active": null
-      },
-      "detected_at": "2026-12-29T03:45:17.376Z",
-      "status": "active",
-      "summary": null
-    },
-    {
-      "type": "rapid_down",
       "ticker": "UNSP",
       "name": "PT Bakrie Sumatera Plantations Tbk",
       "change_pct": -5.77,
@@ -8204,6 +8076,134 @@
       "summary": null
     },
     {
+      "type": "breadth_down",
+      "ticker": "BREADTH",
+      "name": "Pelebaran penurunan pasar",
+      "change_pct": -84,
+      "label": "84% saham melemah",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PAMG",
+      "name": "Bima Sakti Pertiwi Tbk.",
+      "change_pct": -3.12,
+      "move_30min": -3.13,
+      "label": "PAMG -3.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SAPX",
+      "name": "SAPX",
+      "change_pct": -1.64,
+      "move_30min": -3.23,
+      "label": "SAPX -3.2% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
       "type": "rapid_down",
       "ticker": "RANC",
       "name": "RANC",
@@ -8226,23 +8226,23 @@
           {
             "ticker": "LUCY",
             "change_pct": -8.77,
-            "contribution_score": -112.75
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
           },
           {
             "ticker": "INET",
             "change_pct": -6.67,
-            "contribution_score": -102.86
-          },
-          {
-            "ticker": "ADMR",
-            "change_pct": -6.83,
-            "contribution_score": -102.38
+            "contribution_score": -102.97
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-29T03:45:17.376Z",
+      "detected_at": "2026-12-29T04:00:17.785Z",
       "status": "active",
       "summary": null
     },
@@ -8269,23 +8269,711 @@
           {
             "ticker": "LUCY",
             "change_pct": -8.77,
-            "contribution_score": -112.75
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
           },
           {
             "ticker": "INET",
             "change_pct": -6.67,
-            "contribution_score": -102.86
-          },
-          {
-            "ticker": "ADMR",
-            "change_pct": -6.83,
-            "contribution_score": -102.38
+            "contribution_score": -102.97
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-29T03:45:17.376Z",
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BLTA",
+      "name": "PT Berlian Laju Tanker Tbk",
+      "change_pct": 8.33,
+      "move_30min": -3.7,
+      "label": "BLTA -3.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 333.81
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 13.86,
+            "contribution_score": 191.63
+          },
+          {
+            "ticker": "CITY",
+            "change_pct": 12.82,
+            "contribution_score": 188.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "CITY",
+      "name": "CITY",
+      "change_pct": 12.82,
+      "move_30min": 12.1,
+      "label": "CITY +12.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 333.81
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 13.86,
+            "contribution_score": 191.63
+          },
+          {
+            "ticker": "CITY",
+            "change_pct": 12.82,
+            "contribution_score": 188.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "change_pct": 0,
+      "move_30min": -11.11,
+      "label": "TAXI -11.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 333.81
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 13.86,
+            "contribution_score": 191.63
+          },
+          {
+            "ticker": "CITY",
+            "change_pct": 12.82,
+            "contribution_score": 188.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 0,
+      "move_30min": 12.5,
+      "label": "BTEK +12.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 333.81
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 13.86,
+            "contribution_score": 191.63
+          },
+          {
+            "ticker": "CITY",
+            "change_pct": 12.82,
+            "contribution_score": 188.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "ASPI",
+      "name": "PT Asuransi Sinar Mas",
+      "change_pct": 3.48,
+      "move_30min": -4.8,
+      "label": "ASPI -4.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 333.81
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 13.86,
+            "contribution_score": 191.63
+          },
+          {
+            "ticker": "CITY",
+            "change_pct": 12.82,
+            "contribution_score": 188.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BAPA",
+      "name": "PT Bekasi Asri Pemula Tbk",
+      "change_pct": -4.92,
+      "move_30min": -3.33,
+      "label": "BAPA -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "FPNI",
+      "name": "PT Lotte Chemical Titan Tbk",
+      "change_pct": -4.02,
+      "move_30min": -3.47,
+      "label": "FPNI -3.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IMJS",
+      "name": "IMJS",
+      "change_pct": -4.1,
+      "move_30min": -4.1,
+      "label": "IMJS -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "AKSI",
+      "name": "AKSI",
+      "change_pct": -5.88,
+      "move_30min": -4.95,
+      "label": "AKSI -5.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "RICY",
+      "name": "RICY",
+      "change_pct": -5.77,
+      "move_30min": -5.77,
+      "label": "RICY -5.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PNSE",
+      "name": "Pudjiadi & Sons Tbk.",
+      "change_pct": -4.48,
+      "move_30min": -3.76,
+      "label": "PNSE -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BSWD",
+      "name": "PT Bank Of India Indonesia Tbk",
+      "change_pct": 0,
+      "move_30min": -5.72,
+      "label": "BSWD -5.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "GOLD",
+            "change_pct": 24.38,
+            "contribution_score": 333.81
+          },
+          {
+            "ticker": "VINS",
+            "change_pct": 13.86,
+            "contribution_score": 191.63
+          },
+          {
+            "ticker": "CITY",
+            "change_pct": 12.82,
+            "contribution_score": 188.74
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PEHA",
+      "name": "PT Phapros Tbk",
+      "change_pct": -5.07,
+      "move_30min": -5.07,
+      "label": "PEHA -5.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SMMT",
+      "name": "Golden Eagle Energy Tbk.",
+      "change_pct": -4.13,
+      "move_30min": -4.13,
+      "label": "SMMT -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "STAR",
+      "name": "STAR",
+      "change_pct": -2.65,
+      "move_30min": -3.51,
+      "label": "STAR -3.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "OMRE",
+      "name": "PT Indonesia Prima Property Tbk",
+      "change_pct": -4.07,
+      "move_30min": -4.07,
+      "label": "OMRE -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -8.77,
+            "contribution_score": -112.81
+          },
+          {
+            "ticker": "BRMS",
+            "change_pct": -6.19,
+            "contribution_score": -106.12
+          },
+          {
+            "ticker": "INET",
+            "change_pct": -6.67,
+            "contribution_score": -102.97
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-29T04:00:17.785Z",
       "status": "active",
       "summary": null
     }
