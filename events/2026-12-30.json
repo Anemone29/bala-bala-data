@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T06:45:58.733Z",
+  "generated_at": "2026-12-30T07:00:59.355Z",
   "events": [
     {
       "type": "breadth_up",
@@ -7023,23 +7023,711 @@
           {
             "ticker": "ASPI",
             "change_pct": 24.48,
-            "contribution_score": 366.73
+            "contribution_score": 367.15
           },
           {
             "ticker": "TPIA",
-            "change_pct": 11.11,
-            "contribution_score": 188.64
+            "change_pct": 12.76,
+            "contribution_score": 219.23
           },
           {
             "ticker": "BTEK",
             "change_pct": 12.5,
-            "contribution_score": 188.34
+            "contribution_score": 188.9
           }
         ],
         "foreign_flow": null,
         "macro_active": null
       },
-      "detected_at": "2026-12-30T06:45:58.733Z",
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BTEK",
+      "name": "PT Bumi Teknokultura Unggul Tbk",
+      "change_pct": 12.5,
+      "move_30min": 12.5,
+      "label": "BTEK +12.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 367.15
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 12.76,
+            "contribution_score": 219.23
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 12.5,
+            "contribution_score": 188.9
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": 0,
+      "move_30min": 10,
+      "label": "PPRO +10.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 367.15
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 12.76,
+            "contribution_score": 219.23
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 12.5,
+            "contribution_score": 188.9
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "VIVA",
+      "name": "PT Visi Media Asia Tbk",
+      "change_pct": -8.33,
+      "move_30min": -4.35,
+      "label": "VIVA -4.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BLTA",
+      "name": "PT Berlian Laju Tanker Tbk",
+      "change_pct": -3.85,
+      "move_30min": -3.85,
+      "label": "BLTA -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "IPTV",
+      "name": "PT MNC Vision Networks Tbk",
+      "change_pct": -6.25,
+      "move_30min": -6.25,
+      "label": "IPTV -6.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "FAST",
+      "name": "PT Fast Food Indonesia Tbk",
+      "change_pct": 0.85,
+      "move_30min": -4.8,
+      "label": "FAST -4.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 367.15
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 12.76,
+            "contribution_score": 219.23
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 12.5,
+            "contribution_score": 188.9
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "WOOD",
+      "name": "PT Integra Indocabinet Tbk",
+      "change_pct": -4.1,
+      "move_30min": -4.1,
+      "label": "WOOD -4.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BAPI",
+      "name": "BAPI",
+      "change_pct": 0,
+      "move_30min": 7.69,
+      "label": "BAPI +7.7% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 367.15
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 12.76,
+            "contribution_score": 219.23
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 12.5,
+            "contribution_score": 188.9
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "HOKI",
+      "name": "HOKI",
+      "change_pct": -3.33,
+      "move_30min": -3.33,
+      "label": "HOKI -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SAME",
+      "name": "PT Sarana Meditama Metropolitan Tbk",
+      "change_pct": -4.76,
+      "move_30min": -3.85,
+      "label": "SAME -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "NETV",
+      "name": "PT MDTV Media Technologies Tbk",
+      "change_pct": -4,
+      "move_30min": -4,
+      "label": "NETV -4.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "MTLA",
+      "name": "PT Metropolitan Land Tbk",
+      "change_pct": 8.51,
+      "move_30min": 9.29,
+      "label": "MTLA +9.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 367.15
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 12.76,
+            "contribution_score": 219.23
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 12.5,
+            "contribution_score": 188.9
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SNLK",
+      "name": "Sunter Lakeside Hotel Tbk.",
+      "change_pct": -4.55,
+      "move_30min": -4.55,
+      "label": "SNLK -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TRJA",
+      "name": "TRJA",
+      "change_pct": 1.08,
+      "move_30min": -5.05,
+      "label": "TRJA -5.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 367.15
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 12.76,
+            "contribution_score": 219.23
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 12.5,
+            "contribution_score": 188.9
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "SMMT",
+      "name": "Golden Eagle Energy Tbk.",
+      "change_pct": -2.87,
+      "move_30min": -3.33,
+      "label": "SMMT -3.3% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PNSE",
+      "name": "Pudjiadi & Sons Tbk.",
+      "change_pct": -4.55,
+      "move_30min": -4.55,
+      "label": "PNSE -4.5% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "LUCY",
+            "change_pct": -17.54,
+            "contribution_score": -236.72
+          },
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -167.93
+          },
+          {
+            "ticker": "TFAS",
+            "change_pct": -12.28,
+            "contribution_score": -136.5
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T07:00:59.355Z",
       "status": "active",
       "summary": null
     }
