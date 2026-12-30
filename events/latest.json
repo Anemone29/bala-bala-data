@@ -1,4 +1,209 @@
 {
   "generated_at": "2026-12-30T04:00:58.983Z",
-  "events": []
+  "events": [
+    {
+      "type": "breadth_up",
+      "ticker": "BREADTH",
+      "name": "Pelebaran kenaikan pasar",
+      "change_pct": 100,
+      "label": "100% saham menguat",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "FASW",
+            "change_pct": 2.59,
+            "contribution_score": 5.57
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T02:00:58.857Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "GMTD",
+      "name": "PT Gowa Makassar Tourism Development Tbk",
+      "change_pct": 13.07,
+      "move_30min": -3.75,
+      "label": "GMTD -3.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 363.41
+          },
+          {
+            "ticker": "MTEL",
+            "change_pct": 9.71,
+            "contribution_score": 154.22
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 7.41,
+            "contribution_score": 114.59
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T04:00:58.983Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "PPRO",
+      "name": "PT Pembangunan Perumahan Properti Tbk",
+      "change_pct": -9.09,
+      "move_30min": -9.09,
+      "label": "PPRO -9.1% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -160.89
+          },
+          {
+            "ticker": "CTTH",
+            "change_pct": -11.76,
+            "contribution_score": -146.46
+          },
+          {
+            "ticker": "BAPI",
+            "change_pct": -13.33,
+            "contribution_score": -144.78
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T04:00:58.983Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "BAUT",
+      "name": "PT Mitra Pinasthika Mustika Tbk",
+      "change_pct": -9.52,
+      "move_30min": -5,
+      "label": "BAUT -5.0% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "RAAM",
+            "change_pct": -11.76,
+            "contribution_score": -160.89
+          },
+          {
+            "ticker": "CTTH",
+            "change_pct": -11.76,
+            "contribution_score": -146.46
+          },
+          {
+            "ticker": "BAPI",
+            "change_pct": -13.33,
+            "contribution_score": -144.78
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T04:00:58.983Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_down",
+      "ticker": "TRUK",
+      "name": "PT Guna Timur Raya Tbk",
+      "change_pct": 3.64,
+      "move_30min": -5.91,
+      "label": "TRUK -5.9% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 363.41
+          },
+          {
+            "ticker": "MTEL",
+            "change_pct": 9.71,
+            "contribution_score": 154.22
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 7.41,
+            "contribution_score": 114.59
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T04:00:58.983Z",
+      "status": "active",
+      "summary": null
+    }
+  ]
 }
