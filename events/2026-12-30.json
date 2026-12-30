@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T06:30:58.894Z",
+  "generated_at": "2026-12-30T06:45:58.733Z",
   "events": [
     {
       "type": "breadth_up",
@@ -6997,6 +6997,49 @@
         "macro_active": null
       },
       "detected_at": "2026-12-30T06:30:58.894Z",
+      "status": "active",
+      "summary": null
+    },
+    {
+      "type": "rapid_up",
+      "ticker": "BMAS",
+      "name": "PT Bank Maspion Indonesia Tbk",
+      "change_pct": 4.51,
+      "move_30min": 7.75,
+      "label": "BMAS +7.8% dalam 30 menit",
+      "drivers": {
+        "sectors": [
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          },
+          {
+            "avg_change_pct": 0
+          }
+        ],
+        "tickers": [
+          {
+            "ticker": "ASPI",
+            "change_pct": 24.48,
+            "contribution_score": 366.73
+          },
+          {
+            "ticker": "TPIA",
+            "change_pct": 11.11,
+            "contribution_score": 188.64
+          },
+          {
+            "ticker": "BTEK",
+            "change_pct": 12.5,
+            "contribution_score": 188.34
+          }
+        ],
+        "foreign_flow": null,
+        "macro_active": null
+      },
+      "detected_at": "2026-12-30T06:45:58.733Z",
       "status": "active",
       "summary": null
     }
